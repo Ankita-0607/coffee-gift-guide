@@ -46,7 +46,13 @@ h1{margin:12px 0 0;font-family:var(--serif);font-weight:500;font-size:clamp(40px
 .price{margin:4px 0 0;font-size:17px;font-weight:600;color:var(--accent)}
 .buy{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:8px}
 .buy a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px}
-.buy a + a{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.buyrow{display:flex;flex-direction:column;gap:6px}
+.buyrow + .buyrow a{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.coupon{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;min-height:40px;padding:6px 10px;border:1.5px dashed var(--accent);border-radius:10px;background:#FBF6EF;color:var(--accent);font:500 14px var(--sans);cursor:pointer}
+.coupon b{font-weight:700;letter-spacing:.04em;color:var(--ink)}
+.coupon .cnote{flex-basis:100%;font-size:12px;color:var(--muted)}
+.codes{margin:20px auto 0;max-width:600px;display:flex;flex-direction:column;gap:8px}
+.codes .coupon{min-height:44px;font-size:15px}
 .group{margin-top:32px}
 .group h4{margin:0 0 12px;font-size:22px;font-weight:700;letter-spacing:-.01em}
 @media (max-width:600px){
@@ -76,6 +82,7 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
   <h1 id="title">The Coffee Gift Guide</h1>
   <p class="byline" id="byline">by @dark_roast_coder</p>
   <p class="intro" id="intro"></p>
+  <div class="codes" id="codes"></div>
 </header>
 
 <nav class="nav" aria-label="Gift categories">
@@ -137,6 +144,27 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
   }
   function toast(msg){var t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1800)}
 
+  function storeCode(label){
+    var key=(label||'').trim().toLowerCase();if(!key)return null;
+    return (state.data.coupons||[]).find(function(c){return c&&c.code&&(c.store||'').trim().toLowerCase()===key})||null;
+  }
+  function copyCode(code){
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(function(){toast('Code '+code+' copied')},function(){prompt('Copy this code',code)})}
+    else prompt('Copy this code',code);
+  }
+  function couponBtn(code,note,store,compact){
+    var kids;
+    if(compact){
+      kids=['Code ',h('b',{text:code}),' · Copy'];
+      if(note)kids.push(h('span',{class:'cnote',text:note}));
+    }else{
+      kids=[store?store+': ':'','Use code ',h('b',{text:code})];
+      if(note)kids.push(' · '+note);
+      kids.push(' · Copy');
+    }
+    return h('button',{class:'coupon',type:'button','aria-label':'Copy coupon code '+code,onclick:function(){copyCode(code)}},kids);
+  }
+
   function card(it){
     var img=safeImg(it.image);
     var badges=h('div',{class:'badges'},[
@@ -145,7 +173,12 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
     ]);
     var links=(it.links||[]).map(function(l){
       var u=safeUrl(l.url);if(!u)return null;
-      return h('a',{href:u,target:'_blank',rel:'noopener sponsored'},['Buy on '+(l.label||'store')+' ↗']);
+      var code=(l.coupon||'').trim(),note='';
+      if(!code){var sc=storeCode(l.label);if(sc){code=sc.code;note=sc.note}}
+      return h('div',{class:'buyrow'},[
+        h('a',{href:u,target:'_blank',rel:'noopener sponsored'},['Buy on '+(l.label||'store')+' ↗']),
+        code?couponBtn(code,note,null,true):null
+      ]);
     }).filter(Boolean);
     return h('article',{class:'card'+(it.pick?' pick':'')},[
       h('div',{class:'thumb'},[img?h('img',{src:img,alt:it.name,loading:'lazy'}):h('span',{'aria-hidden':'true',text:(it.name||'?').charAt(0)})]),
@@ -209,6 +242,8 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
     if(d.title){$('title').textContent=d.title;document.title=d.title+' · '+(p.handle||'@dark_roast_coder')}
     if(p.handle)$('byline').textContent='by '+p.handle;
     $('intro').textContent=d.intro||'';
+    var cb=$('codes');cb.innerHTML='';
+    (d.coupons||[]).forEach(function(c){if(c&&c.code&&c.showBanner!==false)cb.appendChild(couponBtn(c.code.trim(),c.note,c.store))});
     var pl=$('profileLinks');pl.innerHTML='';
     [['Instagram',p.instagram],['Linktree',p.linktree],['Amazon storefront',p.amazon]].forEach(function(x){
       var u=safeUrl(x[1]);if(u)pl.appendChild(h('a',{href:u,target:'_blank',rel:'noopener'},[x[0]]));
