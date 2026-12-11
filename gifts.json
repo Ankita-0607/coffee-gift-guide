@@ -65,7 +65,7 @@
       "priceLabel": "₹1,500–2,000",
       "note": "Pretty enough to leave out on the counter.",
       "image": "https://brewinggadgets.in/cdn/shop/files/MHW3BOMBERCoffeeServer300mlTransparent.webp?v=1760510404",
-      "pick": true,
+      "pick": false,
       "draft": false,
       "links": [
         {
@@ -85,7 +85,7 @@
       "priceLabel": "",
       "note": "The star of their coffee bar.",
       "image": "",
-      "pick": true,
+      "pick": false,
       "draft": false,
       "links": [
         {
@@ -123,18 +123,18 @@
       "id": "timemore-c3",
       "category": "pour-over",
       "type": "Grinder",
-      "name": "Timemore C3",
+      "name": "1zpresso Q Series Manual",
       "tier": "Upgrade",
-      "price": 0,
+      "price": null,
       "priceLabel": "",
-      "note": "Same family, a step up.",
+      "note": "",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71CSulJedML._SL1500_.jpg",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/timemore-c3-s",
+          "url": "https://coffeeplus.in/products/1zpresso-q-series-manual-coffee-grinder",
           "coupon": "ANKITA5"
         },
         {
