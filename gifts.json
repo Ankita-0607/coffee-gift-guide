@@ -99,12 +99,12 @@
       "id": "timemore-c2",
       "category": "pour-over",
       "type": "Grinder",
-      "name": "Timemore C2",
+      "name": "Timemore C2S",
       "tier": "Starter",
       "price": 4999,
       "priceLabel": "",
       "note": "My go-to grinder recommendation.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ecLFaOwmL._SL1500_.jpg",
       "pick": true,
       "draft": false,
       "links": [
@@ -220,7 +220,7 @@
       "priceLabel": "",
       "note": "Have plastic? This is the easy, beautiful upgrade.",
       "image": "",
-      "pick": true,
+      "pick": false,
       "draft": true,
       "links": []
     },
@@ -956,55 +956,16 @@
       "links": []
     },
     {
-      "id": "dripper-and-server-set",
-      "category": "pour-over",
-      "type": "Brewer",
-      "name": "Dripper and Server Set",
-      "tier": "Investment",
-      "price": null,
-      "priceLabel": "",
-      "note": "A beautiful set that will be on hero of the counter.",
-      "image": "",
-      "pick": true,
-      "draft": false,
-      "links": [
-        {
-          "label": "Store",
-          "url": "https://coffeeplus.in/products/bincoo-orange-pour-over-coffee-maker-set?_pos=1&_sid=3138d5641&_ss=r&variant=64624907682161",
-          "coupon": "ANKITA5"
-        }
-      ]
-    },
-    {
-      "id": "dripper-and-server-set-2",
-      "category": "pour-over",
-      "type": "Brewer",
-      "name": "Dripper and Server Set",
-      "tier": "Investment",
-      "price": 0,
-      "priceLabel": "",
-      "note": "Beautiful set to get smitten by everyday when you make coffee",
-      "image": "",
-      "pick": true,
-      "draft": false,
-      "links": [
-        {
-          "label": "Store",
-          "url": "https://coffeeplus.in/products/diamond-cut-ruby-red-glass-coffee-sharing-pot?variant=64318878876017"
-        }
-      ]
-    },
-    {
       "id": "pour-over-coffee-maker-set",
       "category": "pour-over",
       "type": "Carafe",
       "name": "Full glass dripper + server set",
       "tier": "Upgrade",
-      "price": null,
+      "price": 2000,
       "priceLabel": "",
       "note": "",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81+5GKsLgOL._SL1500_.jpg",
-      "pick": false,
+      "pick": true,
       "draft": false,
       "links": [
         {
