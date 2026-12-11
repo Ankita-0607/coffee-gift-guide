@@ -247,15 +247,20 @@
       "id": "origami-kalita",
       "category": "pour-over",
       "type": "Brewer",
-      "name": "Origami or Kalita Wave",
-      "tier": "Investment",
-      "price": null,
+      "name": "Origami",
+      "tier": "Upgrade",
+      "price": 3500,
       "priceLabel": "",
       "note": "Have both plastic and glass? New shapes to explore.",
-      "image": "",
+      "image": "https://www.benkibrewingtools.com/cdn/shop/products/5_976e980a-6f12-4fbf-834b-00c7f930ce16.jpg?v=1613220266&width=500",
       "pick": false,
       "draft": true,
-      "links": []
+      "links": [
+        {
+          "label": "Benki",
+          "url": "https://www.benkibrewingtools.com/products/origami-coffee-dripper"
+        }
+      ]
     },
     {
       "id": "stovetop-gooseneck",
