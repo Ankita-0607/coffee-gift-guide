@@ -37,8 +37,10 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
 .tag.draft{background:#EDE7DC;color:#5A4630}
 .tag.nolink{background:#F6E3E0;color:var(--danger)}
 .item .acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;flex-shrink:0;max-width:220px}
-.linkrow{display:grid;grid-template-columns:140px 1fr auto;gap:8px;margin-top:8px}
-@media (max-width:560px){.linkrow{grid-template-columns:1fr}}
+.linkrow{display:grid;grid-template-columns:130px 1fr 150px auto;gap:8px;margin-top:8px}
+.couponrow{display:grid;grid-template-columns:1fr 1fr 1.5fr auto;gap:8px;margin-top:8px}
+@media (max-width:560px){.linkrow,.couponrow{grid-template-columns:1fr;padding-bottom:8px;border-bottom:1px dashed var(--line)}}
+.tag.coupon{background:#FBF6EF;color:var(--accent);border:1px dashed var(--accent)}
 .catrow{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:8px}
 .savebar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 16px}
 .savebar .in{max-width:860px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -98,6 +100,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
         <label for="fImage">Image link (optional)</label>
         <input type="url" id="fImage" placeholder="https://… or images/kettle.jpg" autocomplete="off">
         <label>Buy links</label>
+        <p class="help">Coupon code is optional. Leave it empty and a store-wide code from Page settings is used automatically.</p>
         <div id="linkRows"></div>
         <button type="button" class="ghost small" id="btnAddLink" style="margin-top:8px">+ Add a link</button>
         <label class="check"><input type="checkbox" id="fPick"> My pick (shows in “My top picks”, up to 4 per category)</label>
@@ -131,6 +134,10 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
       <label for="sInsta">Instagram link</label><input type="url" id="sInsta">
       <label for="sLinktree">Linktree link</label><input type="url" id="sLinktree">
       <label for="sAmazon">Amazon storefront link</label><input type="url" id="sAmazon">
+      <label>Store-wide coupon codes (optional)</label>
+      <p class="help">The store name must match the store name on your buy links (e.g. “Coffee Plus”). These show in a banner at the top of the guide and on every product from that store.</p>
+      <div id="couponRows"></div>
+      <button type="button" class="ghost small" id="btnAddCoupon" style="margin-top:8px">+ Add a coupon code</button>
       <label>Categories (name and one-line description)</label>
       <div id="catRows"></div>
       <button type="button" class="ghost small" id="btnAddCat" style="margin-top:8px">+ Add a category</button>
@@ -217,6 +224,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     d.categories=Array.isArray(d.categories)?d.categories:[];
     d.items=Array.isArray(d.items)?d.items:[];
     d.profile=d.profile||{};
+    d.coupons=Array.isArray(d.coupons)?d.coupons:[];
     return d;
   }
   function startEditor(d){
@@ -242,8 +250,22 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     $('sTitle').value=data.title||'';$('sIntro').value=data.intro||'';
     $('sHandle').value=p.handle||'';$('sUpdated').value=data.updated||'';
     $('sInsta').value=p.instagram||'';$('sLinktree').value=p.linktree||'';$('sAmazon').value=p.amazon||'';
-    renderCatRows();
+    renderCatRows();renderCouponRows();
   }
+  function renderCouponRows(){
+    var box=$('couponRows');box.innerHTML='';
+    data.coupons.forEach(function(c){
+      var store=el('input',{type:'text',placeholder:'Store (e.g. Coffee Plus)','aria-label':'Store name'});
+      var code=el('input',{type:'text',placeholder:'Code','aria-label':'Coupon code','autocapitalize':'characters',autocomplete:'off'});
+      var note=el('input',{type:'text',placeholder:'e.g. 10% off sitewide','aria-label':'What the code gives'});
+      store.value=c.store||'';code.value=c.code||'';note.value=c.note||'';
+      store.addEventListener('input',function(){c.store=store.value.trim();markDirty()});
+      code.addEventListener('input',function(){c.code=code.value.replace(/\s+/g,'');markDirty()});
+      note.addEventListener('input',function(){c.note=note.value.trim();markDirty()});
+      box.appendChild(el('div',{class:'couponrow'},[store,code,note,el('button',{type:'button',class:'danger small',text:'Remove',onclick:function(){data.coupons.splice(data.coupons.indexOf(c),1);renderCouponRows();markDirty()}})]));
+    });
+  }
+  $('btnAddCoupon').addEventListener('click',function(){data.coupons.push({store:'',code:'',note:''});renderCouponRows();markDirty()});
   function renderCatRows(){
     var box=$('catRows');box.innerHTML='';
     data.categories.forEach(function(c,i){
@@ -273,8 +295,9 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
   function addLinkRow(l){
     var label=el('input',{type:'text',placeholder:'Store (e.g. Coffee Plus)','aria-label':'Store name'});
     var url=el('input',{type:'url',placeholder:'https://…','aria-label':'Link'});
-    label.value=(l&&l.label)||'';url.value=(l&&l.url)||'';
-    var row=el('div',{class:'linkrow'},[label,url,el('button',{type:'button',class:'danger small',text:'Remove',onclick:function(){row.remove()}})]);
+    var coupon=el('input',{type:'text',placeholder:'Coupon code (optional)','aria-label':'Coupon code','autocapitalize':'characters',autocomplete:'off'});
+    label.value=(l&&l.label)||'';url.value=(l&&l.url)||'';coupon.value=(l&&l.coupon)||'';
+    var row=el('div',{class:'linkrow'},[label,url,coupon,el('button',{type:'button',class:'danger small',text:'Remove',onclick:function(){row.remove()}})]);
     $('linkRows').appendChild(row);
   }
   function resetForm(){
@@ -306,9 +329,10 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     var image=$('fImage').value.trim();if(!validImg(image))return err('The image link should start with https://');
     var links=[],bad=false;
     Array.prototype.forEach.call($('linkRows').children,function(row){
-      var ins=row.querySelectorAll('input'),label=ins[0].value.trim(),url=ins[1].value.trim();
-      if(!url&&!label)return;if(!url||!validUrl(url)){bad=true;return}
-      links.push({label:label||'Store',url:url});
+      var ins=row.querySelectorAll('input'),label=ins[0].value.trim(),url=ins[1].value.trim(),code=ins[2].value.replace(/\s+/g,'');
+      if(!url&&!label&&!code)return;if(!url||!validUrl(url)){bad=true;return}
+      var link={label:label||'Store',url:url};if(code)link.coupon=code;
+      links.push(link);
     });
     if(bad)return err('Each buy link needs a full address starting with https://');
     var item={id:editingId||uid(name),category:$('fCategory').value,type:$('fType').value.trim(),name:name,tier:$('fTier').value,
@@ -338,6 +362,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
       if(it.pick)tags.push(el('span',{class:'tag pick',text:'My pick'}));
       if(it.draft)tags.push(el('span',{class:'tag draft',text:'Draft'}));
       if(!hasLink(it))tags.push(el('span',{class:'tag nolink',text:'No link'}));
+      if((it.links||[]).some(function(l){return l.coupon}))tags.push(el('span',{class:'tag coupon',text:'Coupon'}));
       box.appendChild(el('div',{class:'item'},[
         el('div',{class:'meta'},[
           el('div',{class:'name',text:it.name}),
