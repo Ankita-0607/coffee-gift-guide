@@ -973,6 +973,64 @@
           "url": "https://link.amazon/B01kPmbAc"
         }
       ]
+    },
+    {
+      "id": "hoffen-coffee-scale",
+      "category": "pour-over",
+      "type": "Scale",
+      "name": "Hoffen Coffee Scale",
+      "tier": "Starter",
+      "price": 1000,
+      "priceLabel": "",
+      "note": "Battery operated Scale for beginners",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/313SCZswZZL.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0b0vKxdL"
+        }
+      ]
+    },
+    {
+      "id": "timemore-dot-smart",
+      "category": "pour-over",
+      "type": "Scale",
+      "name": "Timemore Dot Smart",
+      "tier": "Investment",
+      "price": 5000,
+      "priceLabel": "",
+      "note": "",
+      "image": "",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/timemore-mirror-dot-smart-coffee-scale",
+          "coupon": "ANKITA5"
+        }
+      ]
+    },
+    {
+      "id": "healthsense-coffee-scale-rechargable",
+      "category": "pour-over",
+      "type": "Scale",
+      "name": "HealthSense Coffee Scale (Rechargable)",
+      "tier": "Upgrade",
+      "price": 2000,
+      "priceLabel": "",
+      "note": "USB Rechargeable, Platform, Tare & Dual Timer, LED Touch Display",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NiBX68QQL._SL1080_.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0bkSZ9j5"
+        }
+      ]
     }
   ],
   "coupons": []
