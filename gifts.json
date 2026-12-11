@@ -46,7 +46,7 @@
       "priceLabel": "~₹600",
       "note": "Simple, sturdy, does the job.",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/5120duk9dgL._SL1000_.jpg",
-      "pick": true,
+      "pick": false,
       "draft": false,
       "links": [
         {
@@ -64,7 +64,7 @@
       "price": 1999,
       "priceLabel": "₹1,500–2,000",
       "note": "Pretty enough to leave out on the counter.",
-      "image": "",
+      "image": "https://brewinggadgets.in/cdn/shop/files/MHW3BOMBERCoffeeServer300mlTransparent.webp?v=1760510404",
       "pick": true,
       "draft": false,
       "links": [
@@ -106,8 +106,18 @@
       "note": "My go-to grinder recommendation.",
       "image": "",
       "pick": true,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/timemore-c2max",
+          "coupon": "ANKITA5"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B07Im6UsU"
+        }
+      ]
     },
     {
       "id": "timemore-c3",
@@ -115,13 +125,23 @@
       "type": "Grinder",
       "name": "Timemore C3",
       "tier": "Upgrade",
-      "price": null,
+      "price": 0,
       "priceLabel": "",
       "note": "Same family, a step up.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71CSulJedML._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/timemore-c3-s",
+          "coupon": "ANKITA5"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B07Im6UsU"
+        }
+      ]
     },
     {
       "id": "zp-k-ultra",
@@ -132,10 +152,15 @@
       "price": null,
       "priceLabel": "",
       "note": "For the all-in coffee nerd.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ecLFaOwmL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/1zpresso-k-ultra-manual-coffee-grinder"
+        }
+      ]
     },
     {
       "id": "muvna-psyche-mini",
@@ -960,6 +985,25 @@
         {
           "label": "Store",
           "url": "https://coffeeplus.in/products/diamond-cut-ruby-red-glass-coffee-sharing-pot?variant=64318878876017"
+        }
+      ]
+    },
+    {
+      "id": "pour-over-coffee-maker-set",
+      "category": "pour-over",
+      "type": "Carafe",
+      "name": "Pour Over Coffee Maker Set,",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81+5GKsLgOL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B01kPmbAc"
         }
       ]
     }
