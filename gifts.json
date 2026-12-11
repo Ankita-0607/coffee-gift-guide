@@ -1036,6 +1036,25 @@
           "url": "https://link.amazon/B0bkSZ9j5"
         }
       ]
+    },
+    {
+      "id": "v60-knockoff",
+      "category": "pour-over",
+      "type": "Brewer",
+      "name": "V60 knockoff",
+      "tier": "Starter",
+      "price": 500,
+      "priceLabel": "",
+      "note": "The best for starting pour over journey",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61tp-oFKlQL._SL1254_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0ih8cG2K"
+        }
+      ]
     }
   ],
   "coupons": []
