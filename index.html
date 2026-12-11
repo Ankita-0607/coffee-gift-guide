@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Coffee Gift Guide · @dark_roast_coder</title>
+<meta name="description" content="Coffee gifts your coffee-obsessed friends will actually use, by brew method and budget.">
+<meta property="og:title" content="The Coffee Gift Guide · @dark_roast_coder">
+<meta property="og:description" content="Pour-over, espresso, alternative brewers, accessories and bar setup gifts, for every budget.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#F6F5F1;--grid:#E4E7EC;--ink:#1F1F1F;--muted:#5E5E5E;--accent:#8A5A2B;--card:#FFFFFF;--line:#E4DED2;--serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;font-family:var(--sans);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 24px;text-align:center}
+.eyebrow{margin:0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{margin:12px 0 0;font-family:var(--serif);font-weight:500;font-size:clamp(40px,8vw,72px);line-height:1.05;letter-spacing:-.01em}
+.byline{margin:10px 0 0;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--muted)}
+.intro{margin:16px auto 0;max-width:600px;font-size:17px;color:#3F3F3F}
+.nav{position:sticky;top:0;z-index:5;background:rgba(246,245,241,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px var(--sans);padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips.price .chip{font-size:14px;padding:8px 14px;min-height:40px}
+.chips.price .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.cat-head{padding:32px 0 8px;text-align:center}
+.cat-head h2{margin:0;font-size:clamp(32px,6vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.cat-head p{margin:8px 0 0;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--muted)}
+.share{margin-top:14px;border:none;background:none;color:var(--accent);font:500 14px var(--sans);text-decoration:underline;cursor:pointer;min-height:44px}
+.section-title{margin:36px 0 16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.card.pick{border:2px solid var(--accent)}
+.thumb{aspect-ratio:1/1;border-radius:12px;background:#FAF8F4;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:8px}
+.thumb img{width:100%;height:100%;object-fit:contain}
+.thumb span{font-family:var(--serif);font-size:44px;color:#B9AE9C}
+.badges{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;min-height:22px}
+.tier{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.mypick{font-size:12px;font-weight:600;color:#fff;background:var(--accent);padding:2px 8px;border-radius:999px}
+.card h3{margin:2px 0 0;font-size:19px;font-weight:700;line-height:1.25}
+.note{margin:0;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--muted)}
+.price{margin:4px 0 0;font-size:17px;font-weight:600;color:var(--accent)}
+.buy{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.buy a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px}
+.buy a + a{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.group{margin-top:32px}
+.group h4{margin:0 0 12px;font-size:22px;font-weight:700;letter-spacing:-.01em}
+@media (max-width:600px){
+header{padding:32px 0 16px}
+.intro{font-size:16px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{padding:10px;border-radius:14px;gap:4px}
+.card h3{font-size:16px}
+.note{font-size:15px}
+.price{font-size:15px}
+.tier,.mypick{font-size:11px}
+.buy a{font-size:14px;padding:8px}
+.group h4{font-size:19px}
+}
+.empty{text-align:center;color:var(--muted);font-family:var(--serif);font-style:italic;font-size:19px;padding:32px 0}
+footer{padding:48px 0 64px;text-align:center;color:var(--muted);font-size:14px}
+footer .links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:500}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <p class="eyebrow">Gift Wrapped</p>
+  <h1 id="title">The Coffee Gift Guide</h1>
+  <p class="byline" id="byline">by @dark_roast_coder</p>
+  <p class="intro" id="intro"></p>
+</header>
+
+<nav class="nav" aria-label="Gift categories">
+  <div class="wrap">
+    <div class="chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="chips price" id="bands" role="group" aria-label="Price range"></div>
+  </div>
+</nav>
+
+<main class="wrap" id="main" aria-live="polite">
+  <p class="empty">Loading the guide…</p>
+</main>
+
+<footer class="wrap">
+  <div class="links" id="profileLinks"></div>
+  <p>Some links are affiliate links. Buying through them costs you nothing extra and supports my coffee content.</p>
+  <p id="updated"></p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var BANDS=[
+    {id:'all',label:'All prices',min:0,max:Infinity},
+    {id:'u1k',label:'Under ₹1K',min:0,max:999},
+    {id:'1-3k',label:'₹1K–3K',min:1000,max:2999},
+    {id:'3-6k',label:'₹3K–6K',min:3000,max:5999},
+    {id:'6k',label:'₹6K+',min:6000,max:Infinity}
+  ];
+  var state={data:null,cat:null,band:'all'};
+  var $=function(id){return document.getElementById(id)};
+
+  function h(tag,attrs,kids){
+    var el=document.createElement(tag);
+    if(attrs){for(var k in attrs){
+      if(k==='text')el.textContent=attrs[k];
+      else if(k==='class')el.className=attrs[k];
+      else if(k.slice(0,2)==='on')el.addEventListener(k.slice(2),attrs[k]);
+      else if(attrs[k]!==null&&attrs[k]!==undefined&&attrs[k]!==false)el.setAttribute(k,attrs[k]);
+    }}
+    (kids||[]).forEach(function(c){if(c)el.appendChild(typeof c==='string'?document.createTextNode(c):c)});
+    return el;
+  }
+  function safeUrl(u){return typeof u==='string'&&/^https?:\/\//i.test(u.trim())?u.trim():null}
+  function safeImg(u){if(typeof u!=='string'||!u.trim())return null;u=u.trim();return /^https?:\/\//i.test(u)||/^[\w\-./]+$/.test(u)?u:null}
+  function fmtPrice(it){
+    if(it.priceLabel)return it.priceLabel;
+    if(typeof it.price==='number')return '₹'+it.price.toLocaleString('en-IN');
+    return 'Check price';
+  }
+  function inBand(it){
+    var b=BANDS.find(function(x){return x.id===state.band});
+    if(!b||b.id==='all')return true;
+    return typeof it.price==='number'&&it.price>=b.min&&it.price<=b.max;
+  }
+  function byPrice(a,b){
+    var pa=typeof a.price==='number'?a.price:Infinity,pb=typeof b.price==='number'?b.price:Infinity;
+    return pa-pb;
+  }
+  function toast(msg){var t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1800)}
+
+  function card(it){
+    var img=safeImg(it.image);
+    var badges=h('div',{class:'badges'},[
+      it.tier?h('span',{class:'tier',text:it.tier}):null,
+      it.pick?h('span',{class:'mypick',text:'My pick'}):null
+    ]);
+    var links=(it.links||[]).map(function(l){
+      var u=safeUrl(l.url);if(!u)return null;
+      return h('a',{href:u,target:'_blank',rel:'noopener sponsored'},['Buy on '+(l.label||'store')+' ↗']);
+    }).filter(Boolean);
+    return h('article',{class:'card'+(it.pick?' pick':'')},[
+      h('div',{class:'thumb'},[img?h('img',{src:img,alt:it.name,loading:'lazy'}):h('span',{'aria-hidden':'true',text:(it.name||'?').charAt(0)})]),
+      badges,
+      h('h3',{text:it.name}),
+      it.note?h('p',{class:'note',text:it.note}):null,
+      h('p',{class:'price',text:fmtPrice(it)}),
+      links.length?h('div',{class:'buy'},links):null
+    ]);
+  }
+
+  function renderNav(){
+    var cats=$('cats');cats.innerHTML='';
+    state.data.categories.forEach(function(c){
+      cats.appendChild(h('button',{class:'chip',type:'button','aria-pressed':String(c.id===state.cat),onclick:function(){location.hash=c.id}},[c.name]));
+    });
+    var bands=$('bands');bands.innerHTML='';
+    BANDS.forEach(function(b){
+      bands.appendChild(h('button',{class:'chip',type:'button','aria-pressed':String(b.id===state.band),onclick:function(){state.band=b.id;render()}},[b.label]));
+    });
+  }
+
+  function renderMain(){
+    var d=state.data,main=$('main');main.innerHTML='';
+    var cat=d.categories.find(function(c){return c.id===state.cat});
+    if(!cat){main.appendChild(h('p',{class:'empty',text:'Pick a category above.'}));return}
+    var items=d.items.filter(function(it){return it.category===cat.id&&!it.draft&&inBand(it)});
+    main.appendChild(h('div',{class:'cat-head'},[
+      h('h2',{text:cat.name}),
+      cat.blurb?h('p',{text:cat.blurb}):null,
+      h('button',{class:'share',type:'button',onclick:function(){
+        var url=location.href.split('#')[0]+'#'+cat.id;
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){toast('Link copied')},function(){prompt('Copy this link',url)})}
+        else prompt('Copy this link',url);
+      }},['Copy link to this list'])
+    ]));
+    if(!items.length){main.appendChild(h('p',{class:'empty',text:'Nothing in this price range yet. Try another one.'}));return}
+    var picks=items.filter(function(it){return it.pick}).slice(0,4);
+    if(picks.length){
+      main.appendChild(h('p',{class:'section-title',text:'My top picks'}));
+      main.appendChild(h('div',{class:'grid'},picks.map(card)));
+    }
+    main.appendChild(h('p',{class:'section-title',text:'Everything, by type'}));
+    var order=[],groups={};
+    items.forEach(function(it){var t=it.type||'More';if(!groups[t]){groups[t]=[];order.push(t)}groups[t].push(it)});
+    order.forEach(function(t){
+      main.appendChild(h('section',{class:'group'},[h('h4',{text:t}),h('div',{class:'grid'},groups[t].slice().sort(byPrice).map(card))]));
+    });
+  }
+
+  function render(){renderNav();renderMain()}
+
+  function fromHash(){
+    var id=decodeURIComponent(location.hash.slice(1));
+    var cats=state.data.categories;
+    state.cat=cats.some(function(c){return c.id===id})?id:(cats[0]&&cats[0].id);
+  }
+
+  function renderStatic(){
+    var d=state.data,p=d.profile||{};
+    if(d.title){$('title').textContent=d.title;document.title=d.title+' · '+(p.handle||'@dark_roast_coder')}
+    if(p.handle)$('byline').textContent='by '+p.handle;
+    $('intro').textContent=d.intro||'';
+    var pl=$('profileLinks');pl.innerHTML='';
+    [['Instagram',p.instagram],['Linktree',p.linktree],['Amazon storefront',p.amazon]].forEach(function(x){
+      var u=safeUrl(x[1]);if(u)pl.appendChild(h('a',{href:u,target:'_blank',rel:'noopener'},[x[0]]));
+    });
+    if(d.updated)$('updated').textContent='Prices last checked '+d.updated+'. Prices and stock change, so check the store before buying.';
+  }
+
+  fetch('gifts.json?v='+Date.now(),{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(function(d){
+      d.categories=d.categories||[];d.items=d.items||[];
+      state.data=d;renderStatic();fromHash();render();
+      window.addEventListener('hashchange',function(){fromHash();render();window.scrollTo({top:$('main').offsetTop-140,behavior:'smooth'})});
+    })
+    .catch(function(){$('main').innerHTML='';$('main').appendChild(h('p',{class:'empty',text:'The guide could not load. Please refresh in a minute.'}))});
+})();
+</script>
+</body>
+</html>

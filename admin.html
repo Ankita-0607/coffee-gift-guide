@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gift Guide Admin</title>
+<style>
+:root{--bg:#F6F5F1;--ink:#1F1F1F;--muted:#5E5E5E;--accent:#8A5A2B;--card:#fff;--line:#E4DED2;--danger:#A12A1E;--ok:#2F6B3A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);line-height:1.45;padding-bottom:96px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px}
+h1{font-size:26px;margin:8px 0 4px}
+h2{font-size:18px;margin:0 0 12px}
+p.help{margin:4px 0 0;color:var(--muted);font-size:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:16px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+input[type=text],input[type=url],input[type=number],input[type=password],input[type=date],select,textarea{width:100%;font:16px Inter,system-ui,sans-serif;padding:10px 12px;border:1px solid #CFC8BA;border-radius:10px;background:#fff;color:var(--ink);min-height:44px}
+textarea{min-height:72px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.check{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:600;font-size:15px}
+.check input{width:22px;height:22px}
+button{font:600 15px Inter,system-ui,sans-serif;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer}
+button.ghost{background:#fff;color:var(--ink)}
+button.danger{background:#fff;color:var(--danger);border-color:var(--danger)}
+button.small{padding:6px 10px;min-height:40px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.toolbar{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:end}
+@media (max-width:560px){.toolbar{grid-template-columns:1fr}}
+.item{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;border-top:1px solid var(--line);padding:12px 0}
+.item:first-child{border-top:none}
+.item .meta{min-width:0}
+.item .name{font-weight:700}
+.item .sub{color:var(--muted);font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-right:4px}
+.tag.pick{background:var(--accent);color:#fff}
+.tag.draft{background:#EDE7DC;color:#5A4630}
+.tag.nolink{background:#F6E3E0;color:var(--danger)}
+.item .acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;flex-shrink:0;max-width:220px}
+.linkrow{display:grid;grid-template-columns:140px 1fr auto;gap:8px;margin-top:8px}
+@media (max-width:560px){.linkrow{grid-template-columns:1fr}}
+.catrow{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:8px}
+.savebar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 16px}
+.savebar .in{max-width:860px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#status{flex:1 1 200px;font-size:14px;color:var(--muted)}
+#status.dirty{color:var(--accent);font-weight:600}
+#status.err{color:var(--danger);font-weight:600}
+#status.ok{color:var(--ok);font-weight:600}
+.hidden{display:none}
+.err-msg{color:var(--danger);font-size:14px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Gift Guide Admin</h1>
+  <p class="help">Add, edit and remove products. Saving commits <code>gifts.json</code> to your GitHub repo, and the public page updates within a minute or two.</p>
+
+  <section class="panel" id="connectPanel">
+    <h2>1. Connect to GitHub</h2>
+    <div class="row">
+      <div><label for="cfgOwner">GitHub username</label><input type="text" id="cfgOwner" autocomplete="off" placeholder="your-username"></div>
+      <div><label for="cfgRepo">Repository</label><input type="text" id="cfgRepo" autocomplete="off" placeholder="coffee-gift-guide"></div>
+    </div>
+    <div class="row">
+      <div><label for="cfgBranch">Branch</label><input type="text" id="cfgBranch" value="main" autocomplete="off"></div>
+      <div><label for="cfgPath">Data file</label><input type="text" id="cfgPath" value="gifts.json" autocomplete="off"></div>
+    </div>
+    <label for="cfgToken">Access token</label>
+    <input type="password" id="cfgToken" autocomplete="off" placeholder="github_pat_…">
+    <p class="help">A fine-grained token with <b>Contents: Read and write</b> on this one repo only. It stays in this browser and is never saved to the site.</p>
+    <label class="check"><input type="checkbox" id="cfgRemember"> Remember token on this device</label>
+    <div class="btns">
+      <button type="button" id="btnConnect">Load from GitHub</button>
+      <button type="button" class="ghost" id="btnLocal">Open without GitHub</button>
+      <button type="button" class="ghost" id="btnForget">Forget token</button>
+    </div>
+    <p class="err-msg hidden" id="connectErr" role="alert"></p>
+  </section>
+
+  <div id="editor" class="hidden">
+    <section class="panel" id="formPanel" aria-labelledby="formTitle">
+      <h2 id="formTitle">Add a product</h2>
+      <form id="itemForm" novalidate>
+        <div class="row">
+          <div><label for="fCategory">Category</label><select id="fCategory" required></select></div>
+          <div><label for="fType">Type (e.g. Grinder, Kettle)</label><input type="text" id="fType" list="typeList" autocomplete="off"><datalist id="typeList"></datalist></div>
+        </div>
+        <label for="fName">Product name</label>
+        <input type="text" id="fName" required autocomplete="off">
+        <div class="row">
+          <div><label for="fTier">Tier</label>
+            <select id="fTier"><option value="">None</option><option>Starter</option><option>Upgrade</option><option>Investment</option></select></div>
+          <div><label for="fPrice">Price in ₹ (numbers only)</label><input type="number" id="fPrice" min="0" step="1" inputmode="numeric"></div>
+          <div><label for="fPriceLabel">Price label (optional)</label><input type="text" id="fPriceLabel" placeholder="e.g. ₹1,500–2,000" autocomplete="off"></div>
+        </div>
+        <label for="fNote">Your one-liner</label>
+        <textarea id="fNote" placeholder="Why you recommend it"></textarea>
+        <label for="fImage">Image link (optional)</label>
+        <input type="url" id="fImage" placeholder="https://… or images/kettle.jpg" autocomplete="off">
+        <label>Buy links</label>
+        <div id="linkRows"></div>
+        <button type="button" class="ghost small" id="btnAddLink" style="margin-top:8px">+ Add a link</button>
+        <label class="check"><input type="checkbox" id="fPick"> My pick (shows in “My top picks”, up to 4 per category)</label>
+        <label class="check"><input type="checkbox" id="fDraft"> Draft (hidden from the public page)</label>
+        <p class="err-msg hidden" id="formErr" role="alert"></p>
+        <div class="btns">
+          <button type="submit" id="btnSaveItem">Add product</button>
+          <button type="button" class="ghost hidden" id="btnCancelEdit">Cancel edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Products</h2>
+      <div class="toolbar">
+        <div><label for="filterCat">Show</label><select id="filterCat"></select></div>
+        <div><label for="filterText">Search</label><input type="text" id="filterText" placeholder="Name or type" autocomplete="off"></div>
+        <div><button type="button" class="ghost" id="btnNew">+ New product</button></div>
+      </div>
+      <div id="itemList" style="margin-top:12px"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Page settings</h2>
+      <label for="sTitle">Page title</label><input type="text" id="sTitle">
+      <label for="sIntro">Intro line</label><textarea id="sIntro"></textarea>
+      <div class="row">
+        <div><label for="sHandle">Handle</label><input type="text" id="sHandle"></div>
+        <div><label for="sUpdated">Prices last checked</label><input type="date" id="sUpdated"></div>
+      </div>
+      <label for="sInsta">Instagram link</label><input type="url" id="sInsta">
+      <label for="sLinktree">Linktree link</label><input type="url" id="sLinktree">
+      <label for="sAmazon">Amazon storefront link</label><input type="url" id="sAmazon">
+      <label>Categories (name and one-line description)</label>
+      <div id="catRows"></div>
+      <button type="button" class="ghost small" id="btnAddCat" style="margin-top:8px">+ Add a category</button>
+    </section>
+  </div>
+</div>
+
+<div class="savebar hidden" id="saveBar">
+  <div class="in">
+    <span id="status" role="status">Loaded</span>
+    <button type="button" class="ghost" id="btnDownload">Download JSON</button>
+    <button type="button" id="btnSave">Save to GitHub</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var CFG_KEY='gg-admin-config',TOKEN_KEY='gg-admin-token';
+  var data=null,sha=null,mode='github',dirty=false,editingId=null;
+
+  /* ---------- config ---------- */
+  function loadCfg(){
+    try{var c=JSON.parse(localStorage.getItem(CFG_KEY)||'{}');
+      ['Owner','Repo','Branch','Path'].forEach(function(k){if(c[k.toLowerCase()])$('cfg'+k).value=c[k.toLowerCase()]});
+      var t=localStorage.getItem(TOKEN_KEY)||sessionStorage.getItem(TOKEN_KEY);
+      if(t){$('cfgToken').value=t;$('cfgRemember').checked=!!localStorage.getItem(TOKEN_KEY)}
+    }catch(e){}
+  }
+  function cfg(){return{owner:$('cfgOwner').value.trim(),repo:$('cfgRepo').value.trim(),branch:$('cfgBranch').value.trim()||'main',path:$('cfgPath').value.trim()||'gifts.json',token:$('cfgToken').value.trim()}}
+  function saveCfg(c){
+    try{
+      localStorage.setItem(CFG_KEY,JSON.stringify({owner:c.owner,repo:c.repo,branch:c.branch,path:c.path}));
+      localStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_KEY);
+      ($('cfgRemember').checked?localStorage:sessionStorage).setItem(TOKEN_KEY,c.token);
+    }catch(e){}
+  }
+
+  /* ---------- GitHub API ---------- */
+  function apiUrl(c){return 'https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+c.path.split('/').map(encodeURIComponent).join('/')}
+  function headers(c){return{'Authorization':'Bearer '+c.token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}}
+  function b64ToText(b64){var bin=atob(b64.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new TextDecoder().decode(bytes)}
+  function textToB64(s){var bytes=new TextEncoder().encode(s),bin='';for(var i=0;i<bytes.length;i++)bin+=String.fromCharCode(bytes[i]);return btoa(bin)}
+  function ghError(r,j){
+    if(r.status===401)return 'GitHub rejected the token. Check it hasn’t expired.';
+    if(r.status===403)return 'The token doesn’t have permission. It needs Contents: Read and write on this repo.';
+    if(r.status===404)return 'Couldn’t find that repo or file. Check the username, repo, branch and file name.';
+    if(r.status===409||r.status===422)return 'The file changed on GitHub since you loaded it. Download your JSON as a backup, then load again.';
+    return (j&&j.message)||('GitHub error '+r.status);
+  }
+  function ghLoad(c){
+    return fetch(apiUrl(c)+'?ref='+encodeURIComponent(c.branch),{headers:headers(c),cache:'no-store'}).then(function(r){
+      return r.json().catch(function(){return null}).then(function(j){
+        if(!r.ok)throw new Error(ghError(r,j));
+        sha=j.sha;return JSON.parse(b64ToText(j.content));
+      });
+    });
+  }
+  function ghSave(c,obj){
+    var body={message:'Update gift guide ('+new Date().toISOString().slice(0,16).replace('T',' ')+')',content:textToB64(JSON.stringify(obj,null,2)+'\n'),branch:c.branch};
+    if(sha)body.sha=sha;
+    return fetch(apiUrl(c),{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},headers(c)),body:JSON.stringify(body)}).then(function(r){
+      return r.json().catch(function(){return null}).then(function(j){
+        if(!r.ok)throw new Error(ghError(r,j));
+        sha=j.content&&j.content.sha;return j;
+      });
+    });
+  }
+
+  /* ---------- helpers ---------- */
+  function setStatus(msg,cls){var s=$('status');s.textContent=msg;s.className=cls||''}
+  function markDirty(){dirty=true;setStatus('Unsaved changes','dirty')}
+  function slug(s){return (s||'item').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'item'}
+  function uid(name){var base=slug(name),id=base,n=2;while(data.items.some(function(i){return i.id===id}))id=base+'-'+(n++);return id}
+  function validUrl(u){return !u||/^https?:\/\/\S+$/i.test(u)}
+  function validImg(u){return !u||/^https?:\/\/\S+$/i.test(u)||/^[\w\-./]+$/.test(u)}
+  function el(tag,props,kids){var e=document.createElement(tag);for(var k in (props||{})){if(k==='text')e.textContent=props[k];else if(k==='class')e.className=props[k];else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),props[k]);else e.setAttribute(k,props[k])}(kids||[]).forEach(function(c){if(c)e.appendChild(typeof c==='string'?document.createTextNode(c):c)});return e}
+  function catName(id){var c=data.categories.find(function(x){return x.id===id});return c?c.name:id}
+  function fmt(it){return it.priceLabel||(typeof it.price==='number'?'₹'+it.price.toLocaleString('en-IN'):'No price')}
+  function hasLink(it){return (it.links||[]).some(function(l){return validUrl(l.url)&&l.url})}
+
+  /* ---------- start editor ---------- */
+  function normalise(d){
+    d.categories=Array.isArray(d.categories)?d.categories:[];
+    d.items=Array.isArray(d.items)?d.items:[];
+    d.profile=d.profile||{};
+    return d;
+  }
+  function startEditor(d){
+    data=normalise(d);dirty=false;
+    $('editor').classList.remove('hidden');$('saveBar').classList.remove('hidden');
+    $('btnSave').classList.toggle('hidden',mode!=='github');
+    fillSettings();refreshCats();resetForm();renderList();
+    setStatus(mode==='github'?'Loaded from GitHub':'Opened without GitHub. Use Download JSON to save.','ok');
+  }
+
+  /* ---------- categories & settings ---------- */
+  function refreshCats(){
+    var f=$('fCategory'),fc=$('filterCat'),keepF=f.value,keepFc=fc.value;
+    f.innerHTML='';fc.innerHTML='';
+    fc.appendChild(el('option',{value:'',text:'All categories'}));
+    data.categories.forEach(function(c){f.appendChild(el('option',{value:c.id,text:c.name}));fc.appendChild(el('option',{value:c.id,text:c.name}))});
+    if(keepF)f.value=keepF;if(keepFc)fc.value=keepFc;
+    var types={};data.items.forEach(function(i){if(i.type)types[i.type]=1});
+    var dl=$('typeList');dl.innerHTML='';Object.keys(types).sort().forEach(function(t){dl.appendChild(el('option',{value:t}))});
+  }
+  function fillSettings(){
+    var p=data.profile;
+    $('sTitle').value=data.title||'';$('sIntro').value=data.intro||'';
+    $('sHandle').value=p.handle||'';$('sUpdated').value=data.updated||'';
+    $('sInsta').value=p.instagram||'';$('sLinktree').value=p.linktree||'';$('sAmazon').value=p.amazon||'';
+    renderCatRows();
+  }
+  function renderCatRows(){
+    var box=$('catRows');box.innerHTML='';
+    data.categories.forEach(function(c,i){
+      var name=el('input',{type:'text',value:c.name,'aria-label':'Category name'});
+      var blurb=el('input',{type:'text',value:c.blurb||'','aria-label':'Category description'});
+      name.addEventListener('input',function(){c.name=name.value;refreshCats();renderList();markDirty()});
+      blurb.addEventListener('input',function(){c.blurb=blurb.value;markDirty()});
+      box.appendChild(el('div',{class:'catrow'},[name,blurb]));
+    });
+  }
+  ['sTitle','sIntro','sHandle','sUpdated','sInsta','sLinktree','sAmazon'].forEach(function(id){
+    $(id).addEventListener('input',function(){
+      var v=$(id).value;
+      if(id==='sTitle')data.title=v;else if(id==='sIntro')data.intro=v;else if(id==='sUpdated')data.updated=v;
+      else if(id==='sHandle')data.profile.handle=v;else if(id==='sInsta')data.profile.instagram=v;
+      else if(id==='sLinktree')data.profile.linktree=v;else if(id==='sAmazon')data.profile.amazon=v;
+      markDirty();
+    });
+  });
+  $('btnAddCat').addEventListener('click',function(){
+    var name=prompt('New category name');if(!name)return;
+    var id=slug(name),base=id,n=2;while(data.categories.some(function(c){return c.id===id}))id=base+'-'+(n++);
+    data.categories.push({id:id,name:name,blurb:''});renderCatRows();refreshCats();markDirty();
+  });
+
+  /* ---------- product form ---------- */
+  function addLinkRow(l){
+    var label=el('input',{type:'text',placeholder:'Store (e.g. Coffee Plus)','aria-label':'Store name'});
+    var url=el('input',{type:'url',placeholder:'https://…','aria-label':'Link'});
+    label.value=(l&&l.label)||'';url.value=(l&&l.url)||'';
+    var row=el('div',{class:'linkrow'},[label,url,el('button',{type:'button',class:'danger small',text:'Remove',onclick:function(){row.remove()}})]);
+    $('linkRows').appendChild(row);
+  }
+  function resetForm(){
+    editingId=null;$('itemForm').reset();$('linkRows').innerHTML='';addLinkRow();
+    var fc=$('filterCat').value;if(fc)$('fCategory').value=fc;
+    $('formTitle').textContent='Add a product';$('btnSaveItem').textContent='Add product';
+    $('btnCancelEdit').classList.add('hidden');$('formErr').classList.add('hidden');
+  }
+  function editItem(it){
+    editingId=it.id;
+    $('fCategory').value=it.category;$('fType').value=it.type||'';$('fName').value=it.name||'';
+    $('fTier').value=it.tier||'';$('fPrice').value=typeof it.price==='number'?it.price:'';$('fPriceLabel').value=it.priceLabel||'';
+    $('fNote').value=it.note||'';$('fImage').value=it.image||'';$('fPick').checked=!!it.pick;$('fDraft').checked=!!it.draft;
+    $('linkRows').innerHTML='';(it.links&&it.links.length?it.links:[{}]).forEach(addLinkRow);
+    $('formTitle').textContent='Edit: '+it.name;$('btnSaveItem').textContent='Update product';
+    $('btnCancelEdit').classList.remove('hidden');$('formErr').classList.add('hidden');
+    $('formPanel').scrollIntoView({behavior:'smooth'});
+  }
+  $('btnAddLink').addEventListener('click',function(){addLinkRow()});
+  $('btnCancelEdit').addEventListener('click',resetForm);
+  $('btnNew').addEventListener('click',function(){resetForm();$('formPanel').scrollIntoView({behavior:'smooth'});$('fName').focus()});
+  $('itemForm').addEventListener('input',function(){$('formErr').classList.add('hidden')});
+  $('itemForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var err=function(m){var x=$('formErr');x.textContent=m;x.classList.remove('hidden')};
+    var name=$('fName').value.trim();if(!name)return err('Enter a product name.');
+    if(!$('fCategory').value)return err('Pick a category.');
+    var priceRaw=$('fPrice').value.trim();if(priceRaw&&!/^\d+$/.test(priceRaw))return err('Price should be a whole number, without ₹ or commas.');
+    var image=$('fImage').value.trim();if(!validImg(image))return err('The image link should start with https://');
+    var links=[],bad=false;
+    Array.prototype.forEach.call($('linkRows').children,function(row){
+      var ins=row.querySelectorAll('input'),label=ins[0].value.trim(),url=ins[1].value.trim();
+      if(!url&&!label)return;if(!url||!validUrl(url)){bad=true;return}
+      links.push({label:label||'Store',url:url});
+    });
+    if(bad)return err('Each buy link needs a full address starting with https://');
+    var item={id:editingId||uid(name),category:$('fCategory').value,type:$('fType').value.trim(),name:name,tier:$('fTier').value,
+      price:priceRaw?parseInt(priceRaw,10):null,priceLabel:$('fPriceLabel').value.trim(),note:$('fNote').value.trim(),image:image,
+      pick:$('fPick').checked,draft:$('fDraft').checked,links:links};
+    if(editingId){var i=data.items.findIndex(function(x){return x.id===editingId});if(i>-1)data.items[i]=item}else data.items.push(item);
+    var picks=data.items.filter(function(x){return x.category===item.category&&x.pick&&!x.draft}).length;
+    markDirty();refreshCats();resetForm();renderList();
+    if(!item.pick)picks=0;
+    setStatus(picks>4?'Unsaved changes · Note: more than 4 picks in '+catName(item.category)+', only the first 4 show':'Unsaved changes',picks>4?'err':'dirty');
+  });
+
+  /* ---------- list ---------- */
+  function move(it,dir){
+    var idx=data.items.indexOf(it),j=idx+dir;
+    while(j>=0&&j<data.items.length&&data.items[j].category!==it.category)j+=dir;
+    if(j<0||j>=data.items.length)return;
+    data.items[idx]=data.items[j];data.items[j]=it;markDirty();renderList();
+  }
+  function renderList(){
+    var box=$('itemList');box.innerHTML='';
+    var fc=$('filterCat').value,q=$('filterText').value.trim().toLowerCase();
+    var list=data.items.filter(function(it){return(!fc||it.category===fc)&&(!q||(it.name+' '+(it.type||'')).toLowerCase().indexOf(q)>-1)});
+    if(!list.length){box.appendChild(el('p',{class:'help',text:'No products here yet.'}));return}
+    list.forEach(function(it){
+      var tags=[];
+      if(it.pick)tags.push(el('span',{class:'tag pick',text:'My pick'}));
+      if(it.draft)tags.push(el('span',{class:'tag draft',text:'Draft'}));
+      if(!hasLink(it))tags.push(el('span',{class:'tag nolink',text:'No link'}));
+      box.appendChild(el('div',{class:'item'},[
+        el('div',{class:'meta'},[
+          el('div',{class:'name',text:it.name}),
+          el('div',{class:'sub',text:[catName(it.category),it.type,it.tier,fmt(it)].filter(Boolean).join(' · ')}),
+          el('div',{},tags)
+        ]),
+        el('div',{class:'acts'},[
+          el('button',{type:'button',class:'ghost small',text:'Edit',onclick:function(){editItem(it)}}),
+          el('button',{type:'button',class:'ghost small','aria-label':'Move up',text:'↑',onclick:function(){move(it,-1)}}),
+          el('button',{type:'button',class:'ghost small','aria-label':'Move down',text:'↓',onclick:function(){move(it,1)}}),
+          el('button',{type:'button',class:'ghost small',text:it.draft?'Publish':'Hide',onclick:function(){it.draft=!it.draft;markDirty();renderList()}}),
+          el('button',{type:'button',class:'danger small',text:'Delete',onclick:function(){if(confirm('Delete “'+it.name+'”?')){data.items.splice(data.items.indexOf(it),1);if(editingId===it.id)resetForm();markDirty();renderList()}}})
+        ])
+      ]));
+    });
+  }
+  $('filterCat').addEventListener('change',renderList);
+  $('filterText').addEventListener('input',renderList);
+
+  /* ---------- load / save ---------- */
+  $('btnConnect').addEventListener('click',function(){
+    var c=cfg(),e=$('connectErr');e.classList.add('hidden');
+    if(!c.owner||!c.repo||!c.token){e.textContent='Fill in your username, repository and token.';e.classList.remove('hidden');return}
+    if(dirty&&!confirm('You have unsaved changes. Load again and lose them?'))return;
+    saveCfg(c);this.disabled=true;var btn=this;
+    ghLoad(c).then(function(d){mode='github';startEditor(d)}).catch(function(x){e.textContent=x.message;e.classList.remove('hidden')}).then(function(){btn.disabled=false});
+  });
+  $('btnLocal').addEventListener('click',function(){
+    var e=$('connectErr');e.classList.add('hidden');
+    fetch('gifts.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
+      .then(function(d){mode='local';startEditor(d)})
+      .catch(function(){
+        var inp=el('input',{type:'file',accept:'application/json,.json'});
+        inp.addEventListener('change',function(){var f=inp.files[0];if(!f)return;f.text().then(function(t){mode='local';startEditor(JSON.parse(t))}).catch(function(){e.textContent='That file isn’t valid JSON.';e.classList.remove('hidden')})});
+        inp.click();
+      });
+  });
+  $('btnForget').addEventListener('click',function(){try{localStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_KEY)}catch(x){}$('cfgToken').value='';$('cfgRemember').checked=false});
+  $('btnSave').addEventListener('click',function(){
+    var c=cfg();if(!c.token){setStatus('Add your token in step 1 first.','err');return}
+    var btn=this;btn.disabled=true;setStatus('Saving…');
+    if(!data.updated)data.updated=new Date().toISOString().slice(0,10);
+    ghSave(c,data).then(function(){dirty=false;setStatus('Saved. The public page updates in a minute or two.','ok')})
+      .catch(function(x){setStatus(x.message,'err')}).then(function(){btn.disabled=false});
+  });
+  $('btnDownload').addEventListener('click',function(){
+    var blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});
+    var a=el('a',{href:URL.createObjectURL(blob),download:'gifts.json'});document.body.appendChild(a);a.click();a.remove();
+  });
+  window.addEventListener('beforeunload',function(e){if(dirty){e.preventDefault();e.returnValue=''}});
+
+  loadCfg();
+})();
+</script>
+</body>
+</html>
