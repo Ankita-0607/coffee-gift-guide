@@ -173,7 +173,7 @@
       "note": "Compact and accurate. Always pick rechargeable.",
       "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
       "pick": false,
-      "draft": false,
+      "draft": true,
       "links": [
         {
           "label": "Coffee Plus",
