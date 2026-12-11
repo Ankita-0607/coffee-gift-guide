@@ -943,6 +943,25 @@
           "coupon": "ANKITA5"
         }
       ]
+    },
+    {
+      "id": "dripper-and-server-set-2",
+      "category": "pour-over",
+      "type": "Brewer",
+      "name": "Dripper and Server Set",
+      "tier": "Investment",
+      "price": 0,
+      "priceLabel": "",
+      "note": "Beautiful set to get smitten by everyday when you make coffee",
+      "image": "",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://coffeeplus.in/products/diamond-cut-ruby-red-glass-coffee-sharing-pot?variant=64318878876017"
+        }
+      ]
     }
   ],
   "coupons": []
