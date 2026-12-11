@@ -228,15 +228,20 @@
       "id": "hario-suiren",
       "category": "pour-over",
       "type": "Brewer",
-      "name": "Hario Suiren",
-      "tier": "Upgrade",
-      "price": 3500,
+      "name": "Hario V60 Plastic",
+      "tier": "Starter",
+      "price": 800,
       "priceLabel": "",
-      "note": "A statement dripper for their counter.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
+      "note": "A beautiful looking dripper",
+      "image": "https://brewinggadgets.in/cdn/shop/files/VD-02-AB_c6add941-7a8e-4f54-ba5c-713d793e8e97.webp?v=1785151851",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Brewing Gadgets",
+          "url": "https://brewinggadgets.in/products/hario-v60-02-plastic-coffee-dripper-amber"
+        }
+      ]
     },
     {
       "id": "origami-kalita",
