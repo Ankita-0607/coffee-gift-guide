@@ -66,8 +66,14 @@
       "note": "Pretty enough to leave out on the counter.",
       "image": "",
       "pick": true,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/mhw-3-bomber-hill-coffee-server",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "glass-set",
@@ -79,9 +85,15 @@
       "priceLabel": "",
       "note": "The star of their coffee bar.",
       "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://coffeeplus.in/products/bincoo-pour-over-coffee-dripper-set-glass?_pos=5&_sid=c5373f739&_ss=r",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "timemore-c2",
@@ -911,6 +923,27 @@
       "pick": false,
       "draft": true,
       "links": []
+    },
+    {
+      "id": "dripper-and-server-set",
+      "category": "pour-over",
+      "type": "Brewer",
+      "name": "Dripper and Server Set",
+      "tier": "Investment",
+      "price": null,
+      "priceLabel": "",
+      "note": "A beautiful set that will be on hero of the counter.",
+      "image": "",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://coffeeplus.in/products/bincoo-orange-pour-over-coffee-maker-set?_pos=1&_sid=3138d5641&_ss=r&variant=64624907682161",
+          "coupon": "ANKITA5"
+        }
+      ]
     }
-  ]
+  ],
+  "coupons": []
 }
