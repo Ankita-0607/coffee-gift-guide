@@ -282,10 +282,15 @@
       "price": 2499,
       "priceLabel": "",
       "note": "No gooseneck yet? Control from day one.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51TVZqQsYFL._SL1024_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B00w3YpYo"
+        }
+      ]
     },
     {
       "id": "espressa-wood-tamper",
@@ -952,15 +957,20 @@
       "id": "electric-gooseneck",
       "category": "pour-over",
       "type": "Kettle",
-      "name": "Electric gooseneck with temperature control",
-      "tier": "Upgrade",
-      "price": 6499,
-      "priceLabel": "",
-      "note": "Set it and pour.",
-      "image": "",
+      "name": "FELLOW STAGG PRO",
+      "tier": "Investment",
+      "price": 25000,
+      "priceLabel": "25000-30000",
+      "note": "One in lifetime purchase",
+      "image": "https://www.benkibrewingtools.com/cdn/shop/files/2_8.png?v=1754640360&width=1024",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Benki Brewing",
+          "url": "https://www.benkibrewingtools.com/products/fellow-stagg-ekg-electric-kettle-0-9l-copy"
+        }
+      ]
     },
     {
       "id": "cypher-pulse",
