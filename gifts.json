@@ -217,21 +217,21 @@
       ]
     },
     {
-      "id": "timemore-dot-smart",
+      "id": "timemore-black-mirror",
       "category": "pour-over",
       "type": "Scale",
-      "name": "Timemore Dot Smart",
-      "tier": "Investment",
-      "price": 5000,
-      "priceLabel": "",
-      "note": "",
-      "image": "https://www.timemore.com/cdn/shop/files/Dot-2.png?v=1793780887&width=1280",
+      "name": "MUVNA Psyche Mini Coffee Scale",
+      "tier": "Upgrade",
+      "price": 4993,
+      "priceLabel": "3500-4000",
+      "note": "The classic coffee scale.",
+      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/timemore-mirror-dot-smart-coffee-scale",
+          "url": "https://coffeeplus.in/products/muvna-0-1g-high-precision-psyche-scale",
           "coupon": "ANKITA5"
         }
       ]
@@ -1011,21 +1011,21 @@
       ]
     },
     {
-      "id": "timemore-black-mirror",
+      "id": "timemore-dot-smart",
       "category": "pour-over",
       "type": "Scale",
-      "name": "MUVNA Psyche Mini Coffee Scale",
-      "tier": "Upgrade",
-      "price": 4993,
-      "priceLabel": "3500-4000",
-      "note": "The classic coffee scale.",
-      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
+      "name": "Timemore Dot Smart",
+      "tier": "Investment",
+      "price": 5000,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://www.timemore.com/cdn/shop/files/Dot-2.png?v=1793780887&width=1280",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/muvna-0-1g-high-precision-psyche-scale",
+          "url": "https://coffeeplus.in/products/timemore-mirror-dot-smart-coffee-scale",
           "coupon": "ANKITA5"
         }
       ]
