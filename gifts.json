@@ -95,22 +95,21 @@
       ]
     },
     {
-      "id": "glass-set",
+      "id": "pour-over-coffee-maker-set",
       "category": "pour-over",
       "type": "Carafe",
-      "name": "Full glass dripper + server set",
+      "name": "Hario V60 Glass Brewing Kit",
       "tier": "Investment",
-      "price": null,
-      "priceLabel": "",
-      "note": "The star of their coffee bar.",
-      "image": "",
-      "pick": false,
-      "draft": true,
+      "price": 3500,
+      "priceLabel": "3000-3500",
+      "note": "Everything in one set , with glass brewer",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61GYmsOttwL._SL1500_.jpg",
+      "pick": true,
+      "draft": false,
       "links": [
         {
-          "label": "Store",
-          "url": "https://coffeeplus.in/products/bincoo-pour-over-coffee-dripper-set-glass?_pos=5&_sid=c5373f739&_ss=r",
-          "coupon": "ANKITA5"
+          "label": "Amazon",
+          "url": "https://link.amazon/B022pVjxk"
         }
       ]
     },
@@ -992,21 +991,22 @@
       "links": []
     },
     {
-      "id": "pour-over-coffee-maker-set",
+      "id": "glass-set",
       "category": "pour-over",
       "type": "Carafe",
-      "name": "Hario V60 Glass Brewing Kit",
+      "name": "Full glass dripper + server set",
       "tier": "Investment",
-      "price": 3500,
-      "priceLabel": "3000-3500",
-      "note": "Everything in one set , with glass brewer",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61GYmsOttwL._SL1500_.jpg",
-      "pick": true,
-      "draft": false,
+      "price": null,
+      "priceLabel": "",
+      "note": "The star of their coffee bar.",
+      "image": "",
+      "pick": false,
+      "draft": true,
       "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B022pVjxk"
+          "label": "Store",
+          "url": "https://coffeeplus.in/products/bincoo-pour-over-coffee-dripper-set-glass?_pos=5&_sid=c5373f739&_ss=r",
+          "coupon": "ANKITA5"
         }
       ]
     },
