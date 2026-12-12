@@ -274,21 +274,21 @@
       ]
     },
     {
-      "id": "stovetop-gooseneck",
+      "id": "gooseneck-kettle",
       "category": "pour-over",
       "type": "Kettle",
-      "name": "Stovetop gooseneck with thermometer",
+      "name": "Gooseneck kettle",
       "tier": "Starter",
-      "price": 2499,
-      "priceLabel": "",
-      "note": "No gooseneck yet? Control from day one.",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51TVZqQsYFL._SL1024_.jpg",
+      "price": 899,
+      "priceLabel": "500-1000",
+      "note": "When you are just starting out",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Lo5bZaW3L._SL1254_.jpg",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Amazon",
-          "url": "https://link.amazon/B00w3YpYo"
+          "url": "https://link.amazon/B00IcCb7Q"
         }
       ]
     },
@@ -954,6 +954,25 @@
       "links": []
     },
     {
+      "id": "stovetop-gooseneck",
+      "category": "pour-over",
+      "type": "Kettle",
+      "name": "Stovetop gooseneck with thermometer",
+      "tier": "Starter",
+      "price": 2499,
+      "priceLabel": "",
+      "note": "No gooseneck yet? Control from day one.",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51TVZqQsYFL._SL1024_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B00w3YpYo"
+        }
+      ]
+    },
+    {
       "id": "cypher-pulse",
       "category": "pour-over",
       "type": "Kettle",
@@ -969,25 +988,6 @@
         {
           "label": "Cipher",
           "url": "https://cipherbrewing.com/products/pulse-2-0"
-        }
-      ]
-    },
-    {
-      "id": "electric-gooseneck",
-      "category": "pour-over",
-      "type": "Kettle",
-      "name": "FELLOW STAGG PRO",
-      "tier": "Investment",
-      "price": 25000,
-      "priceLabel": "25000-30000",
-      "note": "One in lifetime purchase",
-      "image": "https://www.benkibrewingtools.com/cdn/shop/files/2_8.png?v=1754640360&width=1024",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Benki Brewing",
-          "url": "https://www.benkibrewingtools.com/products/fellow-stagg-ekg-electric-kettle-0-9l-copy"
         }
       ]
     },
@@ -1016,7 +1016,7 @@
       "category": "pour-over",
       "type": "Scale",
       "name": "Timemore Dot Smart",
-      "tier": "Investment",
+      "tier": "Upgrade",
       "price": 5000,
       "priceLabel": "",
       "note": "",
@@ -1157,21 +1157,21 @@
       ]
     },
     {
-      "id": "gooseneck-kettle",
+      "id": "electric-gooseneck",
       "category": "pour-over",
       "type": "Kettle",
-      "name": "Gooseneck kettle",
-      "tier": "Starter",
-      "price": 899,
-      "priceLabel": "500-1000",
-      "note": "When you are just starting out",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Lo5bZaW3L._SL1254_.jpg",
+      "name": "FELLOW STAGG PRO",
+      "tier": "Investment",
+      "price": 25000,
+      "priceLabel": "25000-30000",
+      "note": "One in lifetime purchase",
+      "image": "https://www.benkibrewingtools.com/cdn/shop/files/2_8.png?v=1754640360&width=1024",
       "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B00IcCb7Q"
+          "label": "Benki Brewing",
+          "url": "https://www.benkibrewingtools.com/products/fellow-stagg-ekg-electric-kettle-0-9l-copy"
         }
       ]
     },
