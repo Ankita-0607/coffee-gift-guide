@@ -92,9 +92,10 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
         <div class="row">
           <div><label for="fTier">Tier</label>
             <select id="fTier"><option value="">None</option><option>Starter</option><option>Upgrade</option><option>Investment</option></select></div>
-          <div><label for="fPrice">Price in ₹ (numbers only)</label><input type="number" id="fPrice" min="0" step="1" inputmode="numeric"></div>
+          <div><label for="fPrice">Price in ₹</label><input type="text" id="fPrice" inputmode="numeric" placeholder="e.g. 2500 or ₹2,500" autocomplete="off"></div>
           <div><label for="fPriceLabel">Price label (optional)</label><input type="text" id="fPriceLabel" placeholder="e.g. ₹1,500–2,000" autocomplete="off"></div>
         </div>
+        <p class="help hidden" id="labelWarn">The guide shows the price label instead of the price. <button type="button" class="ghost small" id="btnClearLabel">Clear label</button></p>
         <label for="fNote">Your one-liner</label>
         <textarea id="fNote" placeholder="Why you recommend it"></textarea>
         <label for="fImage">Image link (optional)</label>
@@ -217,7 +218,16 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
   function validImg(u){return !u||/^https?:\/\/\S+$/i.test(u)||/^[\w\-./]+$/.test(u)}
   function el(tag,props,kids){var e=document.createElement(tag);for(var k in (props||{})){if(k==='text')e.textContent=props[k];else if(k==='class')e.className=props[k];else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),props[k]);else e.setAttribute(k,props[k])}(kids||[]).forEach(function(c){if(c)e.appendChild(typeof c==='string'?document.createTextNode(c):c)});return e}
   function catName(id){var c=data.categories.find(function(x){return x.id===id});return c?c.name:id}
-  function fmt(it){return it.priceLabel||(typeof it.price==='number'?'₹'+it.price.toLocaleString('en-IN'):'No price')}
+  function parsePrice(s){
+    s=(s||'').replace(/rs\.?|inr|₹|,|\/-|\s/gi,'');
+    if(!s)return null;
+    if(!/^\d+(\.\d+)?$/.test(s))return null;
+    return Math.round(parseFloat(s));
+  }
+  function fmt(it){
+    var p=typeof it.price==='number'?'₹'+it.price.toLocaleString('en-IN'):'No price';
+    return it.priceLabel?'Shows “'+it.priceLabel+'” ('+p+')':p;
+  }
   function hasLink(it){return (it.links||[]).some(function(l){return validUrl(l.url)&&l.url})}
 
   /* ---------- start editor ---------- */
@@ -305,7 +315,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     editingId=null;$('itemForm').reset();$('linkRows').innerHTML='';addLinkRow();
     var fc=$('filterCat').value;if(fc)$('fCategory').value=fc;
     $('formTitle').textContent='Add a product';$('btnSaveItem').textContent='Add product';
-    $('btnCancelEdit').classList.add('hidden');$('formErr').classList.add('hidden');
+    $('btnCancelEdit').classList.add('hidden');$('formErr').classList.add('hidden');checkLabel();
   }
   function editItem(it){
     editingId=it.id;
@@ -314,9 +324,12 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     $('fNote').value=it.note||'';$('fImage').value=it.image||'';$('fPick').checked=!!it.pick;$('fDraft').checked=!!it.draft;
     $('linkRows').innerHTML='';(it.links&&it.links.length?it.links:[{}]).forEach(addLinkRow);
     $('formTitle').textContent='Edit: '+it.name;$('btnSaveItem').textContent='Update product';
-    $('btnCancelEdit').classList.remove('hidden');$('formErr').classList.add('hidden');
+    $('btnCancelEdit').classList.remove('hidden');$('formErr').classList.add('hidden');checkLabel();
     $('formPanel').scrollIntoView({behavior:'smooth'});
   }
+  function checkLabel(){$('labelWarn').classList.toggle('hidden',!$('fPriceLabel').value.trim())}
+  $('fPriceLabel').addEventListener('input',checkLabel);
+  $('btnClearLabel').addEventListener('click',function(){$('fPriceLabel').value='';checkLabel();$('fPrice').focus()});
   $('btnAddLink').addEventListener('click',function(){addLinkRow()});
   $('btnCancelEdit').addEventListener('click',resetForm);
   $('btnNew').addEventListener('click',function(){resetForm();$('formPanel').scrollIntoView({behavior:'smooth'});$('fName').focus()});
@@ -326,7 +339,8 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     var err=function(m){var x=$('formErr');x.textContent=m;x.classList.remove('hidden')};
     var name=$('fName').value.trim();if(!name)return err('Enter a product name.');
     if(!$('fCategory').value)return err('Pick a category.');
-    var priceRaw=$('fPrice').value.trim();if(priceRaw&&!/^\d+$/.test(priceRaw))return err('Price should be a whole number, without ₹ or commas.');
+    var priceRaw=$('fPrice').value.trim(),price=parsePrice(priceRaw);
+    if(priceRaw&&price===null)return err('Couldn’t read the price “'+priceRaw+'”. Type a number like 2500 or ₹2,500.');
     var image=$('fImage').value.trim();if(!validImg(image))return err('The image link should start with https://');
     var links=[],bad=false;
     Array.prototype.forEach.call($('linkRows').children,function(row){
@@ -337,7 +351,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     });
     if(bad)return err('Each buy link needs a full address starting with https://');
     var item={id:editingId||uid(name),category:$('fCategory').value,type:$('fType').value.trim(),name:name,tier:$('fTier').value,
-      price:priceRaw?parseInt(priceRaw,10):null,priceLabel:$('fPriceLabel').value.trim(),note:$('fNote').value.trim(),image:image,
+      price:price,priceLabel:$('fPriceLabel').value.trim(),note:$('fNote').value.trim(),image:image,
       pick:$('fPick').checked,draft:$('fDraft').checked,links:links};
     if(editingId){var i=data.items.findIndex(function(x){return x.id===editingId});if(i>-1)data.items[i]=item}else data.items.push(item);
     var picks=data.items.filter(function(x){return x.category===item.category&&x.pick&&!x.draft}).length;
