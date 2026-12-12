@@ -998,14 +998,14 @@
       "name": "Full glass dripper + server set",
       "tier": "Investment",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "3000-5000",
       "note": "The star of their coffee bar.",
       "image": "https://mobileimages.lowes.com/productimages/c599f558-d848-4fe7-9619-f3ed1772d6ab/90472748.jpeg?size=pdhism",
       "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "Store",
+          "label": "Coffee Plus",
           "url": "https://coffeeplus.in/products/bincoo-pour-over-coffee-dripper-set-glass?_pos=5&_sid=c5373f739&_ss=r",
           "coupon": "ANKITA5"
         }
