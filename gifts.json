@@ -56,25 +56,6 @@
       ]
     },
     {
-      "id": "v60-coffee-server",
-      "category": "pour-over",
-      "type": "Carafe",
-      "name": "V60 Coffee Server",
-      "tier": "Upgrade",
-      "price": null,
-      "priceLabel": "1000-1500",
-      "note": "A server that will last you forever",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NBB3H4jHL._SL1500_.jpg",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Amazon",
-          "url": "https://link.amazon/B09xOvz7V"
-        }
-      ]
-    },
-    {
       "id": "hill-server",
       "category": "pour-over",
       "type": "Carafe",
@@ -91,6 +72,25 @@
           "label": "Coffee Plus",
           "url": "https://coffeeplus.in/products/mhw-3-bomber-hill-coffee-server",
           "coupon": "ANKITA5"
+        }
+      ]
+    },
+    {
+      "id": "v60-coffee-server",
+      "category": "pour-over",
+      "type": "Carafe",
+      "name": "V60 Coffee Server",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "1000-1500",
+      "note": "A server that will last you forever",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NBB3H4jHL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B09xOvz7V"
         }
       ]
     },
@@ -1007,7 +1007,7 @@
       "name": "Hario V60 Glass Brewing Kit",
       "tier": "Investment",
       "price": 3500,
-      "priceLabel": "",
+      "priceLabel": "3000-3500",
       "note": "Everything in one set , with glass brewer",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61GYmsOttwL._SL1500_.jpg",
       "pick": true,
