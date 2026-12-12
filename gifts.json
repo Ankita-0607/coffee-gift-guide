@@ -1086,6 +1086,26 @@
           "url": "https://www.arakucoffee.in/products/hario-v60-immersion-dripper-switch-size-02?variant=48874625237312&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=23276545363&gbraid=0AAAAAqHcbNR9yIkG8ki7AQrv6bQYa5JWP&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKcAS2B5ETcgXNm6KfhM6leskLaLikGJFGH5grysWTmYuOBUx0zxYDhoCU4UQAvD_BwE"
         }
       ]
+    },
+    {
+      "id": "difluid-microbalance-scale",
+      "category": "pour-over",
+      "type": "Scale",
+      "name": "DiFluid Microbalance Scale",
+      "tier": "Investment",
+      "price": null,
+      "priceLabel": "1000-15000",
+      "note": "For the nerds",
+      "image": "https://digitizefluid.com/cdn/shop/files/Build_Recipe.png?v=1753331461&width=1800",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/difluid-microbalance-scale?variant=63749303337329",
+          "coupon": "ANKITA5"
+        }
+      ]
     }
   ],
   "coupons": []
