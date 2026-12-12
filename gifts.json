@@ -1011,20 +1011,6 @@
       ]
     },
     {
-      "id": "mhw-cube-pro-max",
-      "category": "pour-over",
-      "type": "Scale",
-      "name": "MHW-3BOMBER Cube 3.0 Pro Max",
-      "tier": "Investment",
-      "price": 7890,
-      "priceLabel": "",
-      "note": "The fancy one.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
-    },
-    {
       "id": "timemore-dot-smart",
       "category": "pour-over",
       "type": "Scale",
