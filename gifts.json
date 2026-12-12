@@ -483,13 +483,19 @@
       "type": "Moka pot",
       "name": "Bincoo 3-Cup Moka Pot",
       "tier": "Starter",
-      "price": 2323,
-      "priceLabel": "",
+      "price": 2723,
+      "priceLabel": "~3000",
       "note": "A lovely first moka pot. On induction? Do the magnet test.",
-      "image": "",
+      "image": "https://www.bincoo.com/cdn/shop/files/27ca2d925d19ec087e1d66bdbfea68c3.jpg?v=1766126555&width=1946",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/stovetop-moka-pot-portable-3-cup-espresso-maker?srsltid=AY6E961Z7XtSP2rPxrxn9UfjiWKBYod7P2UO3wlrj5eQV2uaxN6dCSBM",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "mhw-double-valve",
@@ -498,26 +504,17 @@
       "name": "MHW-3BOMBER Double Valve Moka Pot",
       "tier": "Upgrade",
       "price": 4933,
-      "priceLabel": "",
+      "priceLabel": "~5000",
       "note": "For the friend who already has a basic one.",
-      "image": "",
-      "pick": true,
-      "draft": true,
-      "links": []
-    },
-    {
-      "id": "mhw-flipped-moka",
-      "category": "alt-brewers",
-      "type": "Moka pot",
-      "name": "MHW-3BOMBER Flipped Moka Pot Gift Box",
-      "tier": "Investment",
-      "price": 9793,
-      "priceLabel": "",
-      "note": "Comes in its own gift box.",
-      "image": "",
+      "image": "https://fixcoffee.shop/cdn/shop/files/fc-hero-canon-v5-mhw-3bomber-double-valve-moka-pot-100ml.png?v=1787476794",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/mhw-3bomber-double-valve-moka-pot?srsltid=AY6E961GAIbUaYY6ENyH4MauPj5WJETxsaXkXRCbmDxwURAzPVM6Ca76"
+        }
+      ]
     },
     {
       "id": "panca-steel-filter",
@@ -528,10 +525,15 @@
       "price": 299,
       "priceLabel": "",
       "note": "Where the filter kaapi journey starts.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71hTZHT2YkL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0hPNRHxf"
+        }
+      ]
     },
     {
       "id": "pappa-brass-filter",
@@ -542,7 +544,7 @@
       "price": 989,
       "priceLabel": "",
       "note": "Brass, 4 cups.",
-      "image": "",
+      "image": "https://rukminim2.flixcart.com/image/3456/3456/xif0q/coffee-maker/a/e/t/brass-coffee-filter-traditional-brass-coffee-filter-south-indian-original-imagtfrhanyxhvry.jpeg?q=90",
       "pick": false,
       "draft": false,
       "links": [
@@ -558,7 +560,7 @@
       "type": "South Indian filter",
       "name": "Brass filter + davara tumbler set",
       "tier": "Investment",
-      "price": 4299,
+      "price": 3000,
       "priceLabel": "",
       "note": "The full ritual. The pour is where the froth comes from.",
       "image": "",
@@ -566,8 +568,8 @@
       "draft": false,
       "links": [
         {
-          "label": "Velan Store",
-          "url": "https://velanstore.com/products/pure-brass-coffee-filter-with-davara-tumbler"
+          "label": "Amazon",
+          "url": "https://link.amazon/B0hwxo3SN"
         }
       ]
     },
@@ -575,29 +577,39 @@
       "id": "bincoo-french-press",
       "category": "alt-brewers",
       "type": "French press",
-      "name": "Bincoo Double Wall Steel French Press 1L",
-      "tier": "Upgrade",
-      "price": 2523,
+      "name": "Rosegold French Press",
+      "tier": "Starter",
+      "price": 1000,
       "priceLabel": "",
       "note": "Glass ones break sooner or later.",
       "image": "",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Flipkart",
+          "url": "https://www.flipkart.com/upscale-upb450rg350-2-cups-coffee-maker/p/itm49218bb500597?pid=CMKFZYTMMGDDZTGG&lid=LSTCMKFZYTMMGDDZTGGUX6T8Q&marketplace=FLIPKART&q=french+press&store=j9e%2Fm38&srno=s_1_25&otracker=search&otracker1=search&fm=Search&iid=f387b941-8e8b-4a61-a74a-fde0e1767eb7.CMKFZYTMMGDDZTGG.SEARCH&ppt=sp&ppn=sp&ssid=ttg0ne8tds0000001797069083647&qH=ecf97269e5cd5e42&ov_redirect=true&ov_redirect=true"
+        }
+      ]
     },
     {
       "id": "aeropress-original",
       "category": "alt-brewers",
       "type": "AeroPress",
       "name": "AeroPress Original",
-      "tier": "Starter",
+      "tier": "Upgrade",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "4000-5000",
       "note": "My favourite brewer.",
       "image": "",
       "pick": true,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Brewing Gadget",
+          "url": "https://brewinggadgets.in/products/aeropress-coffee"
+        }
+      ]
     },
     {
       "id": "aeropress-go",
@@ -637,15 +649,20 @@
       "id": "bincoo-cold-brew-cup",
       "category": "alt-brewers",
       "type": "Cold brew",
-      "name": "Bincoo Cold Brew Travel Cup",
+      "name": "Cold Brew Maker",
       "tier": "Starter",
-      "price": 2790,
+      "price": 1500,
       "priceLabel": "",
       "note": "Brew overnight, carry it to work.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61hbOs93YjL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B09BVASOs"
+        }
+      ]
     },
     {
       "id": "timemore-icicle",
@@ -656,7 +673,7 @@
       "price": 3427,
       "priceLabel": "",
       "note": "600ml, with a full-length fine filter.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41WeYQcTyeL._SL1100_.jpg",
       "pick": false,
       "draft": false,
       "links": [
@@ -664,6 +681,10 @@
           "label": "Coffee Plus",
           "url": "https://coffeeplus.in/products/timemore-icicle-cold-brewer-india-coffeeplus",
           "coupon": "ANKITA5"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B063hQJp2"
         }
       ]
     },
@@ -1439,6 +1460,63 @@
         {
           "label": "Amzaon",
           "url": "https://link.amazon/B0ewDKtbA"
+        }
+      ]
+    },
+    {
+      "id": "fresco-moka-pot",
+      "category": "alt-brewers",
+      "type": "Moka pot",
+      "name": "Fresco Moka Pot",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "~2500",
+      "note": "Most beautiful and functional Moka pot",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71edjOviL7L._SL1500_.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B01GOUBYO"
+        }
+      ]
+    },
+    {
+      "id": "french-press",
+      "category": "alt-brewers",
+      "type": "French press",
+      "name": "French Press",
+      "tier": "Starter",
+      "price": 900,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81n7IDrecNL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B01uwcgKU"
+        }
+      ]
+    },
+    {
+      "id": "vietnamese-phin",
+      "category": "alt-brewers",
+      "type": "South Indian filter",
+      "name": "Vietnamese Phin",
+      "tier": "Starter",
+      "price": 700,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/615HkJDiL6L._SL1254_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B04AXEMs0"
         }
       ]
     }
