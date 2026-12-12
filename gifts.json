@@ -1346,6 +1346,63 @@
           "url": "https://link.amazon/B01FkspXt"
         }
       ]
+    },
+    {
+      "id": "puck-screen",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "Puck Screen",
+      "tier": "Starter",
+      "price": 500,
+      "priceLabel": "~500",
+      "note": "Keeps espresso machine's group head clean",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/710FpYPSBUL._SL1254_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51gWk5YdeEL._SL1024_.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dosing-ring",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "Dosing Ring",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "700",
+      "note": "Mess free dosing",
+      "image": "https://m.media-amazon.com/images/I/711DjC+EMdL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B07rH2uak"
+        }
+      ]
+    },
+    {
+      "id": "coffee-doser",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "Coffee Doser",
+      "tier": "Starter",
+      "price": 400,
+      "priceLabel": "~500",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61swVZOHX4L._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B06mNAe1z"
+        }
+      ]
     }
   ],
   "coupons": []
