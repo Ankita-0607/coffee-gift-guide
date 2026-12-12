@@ -236,20 +236,6 @@
       ]
     },
     {
-      "id": "cp-glass-dripper",
-      "category": "pour-over",
-      "type": "Brewer",
-      "name": "Coffee Plus Glass Dripper",
-      "tier": "Starter",
-      "price": 1190,
-      "priceLabel": "",
-      "note": "Have plastic? This is the easy, beautiful upgrade.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
-    },
-    {
       "id": "hario-suiren",
       "category": "pour-over",
       "type": "Brewer",
@@ -272,14 +258,14 @@
       "id": "origami-kalita",
       "category": "pour-over",
       "type": "Brewer",
-      "name": "Origami",
+      "name": "Origami Ceramic Medium",
       "tier": "Upgrade",
       "price": 3500,
       "priceLabel": "",
       "note": "Have both plastic and glass? New shapes to explore.",
       "image": "https://www.benkibrewingtools.com/cdn/shop/products/5_976e980a-6f12-4fbf-834b-00c7f930ce16.jpg?v=1613220266&width=500",
       "pick": false,
-      "draft": true,
+      "draft": false,
       "links": [
         {
           "label": "Benki",
@@ -1031,21 +1017,22 @@
       ]
     },
     {
-      "id": "healthsense-coffee-scale-rechargable",
+      "id": "difluid-microbalance-scale",
       "category": "pour-over",
       "type": "Scale",
-      "name": "HealthSense Coffee Scale (Rechargable)",
-      "tier": "Upgrade",
-      "price": 2000,
-      "priceLabel": "",
-      "note": "USB Rechargeable, Platform, Tare & Dual Timer, LED Touch Display",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NiBX68QQL._SL1080_.jpg",
+      "name": "DiFluid Microbalance Scale",
+      "tier": "Investment",
+      "price": null,
+      "priceLabel": "1000-15000",
+      "note": "For the nerds",
+      "image": "https://digitizefluid.com/cdn/shop/files/Build_Recipe.png?v=1753331461&width=1800",
       "pick": false,
-      "draft": true,
+      "draft": false,
       "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B0bkSZ9j5"
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/difluid-microbalance-scale?variant=63749303337329",
+          "coupon": "ANKITA5"
         }
       ]
     },
@@ -1088,22 +1075,21 @@
       ]
     },
     {
-      "id": "difluid-microbalance-scale",
+      "id": "healthsense-coffee-scale-rechargable",
       "category": "pour-over",
       "type": "Scale",
-      "name": "DiFluid Microbalance Scale",
-      "tier": "Investment",
-      "price": null,
-      "priceLabel": "1000-15000",
-      "note": "For the nerds",
-      "image": "https://digitizefluid.com/cdn/shop/files/Build_Recipe.png?v=1753331461&width=1800",
+      "name": "HealthSense Coffee Scale (Rechargable)",
+      "tier": "Upgrade",
+      "price": 2000,
+      "priceLabel": "",
+      "note": "USB Rechargeable, Platform, Tare & Dual Timer, LED Touch Display",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NiBX68QQL._SL1080_.jpg",
       "pick": false,
-      "draft": false,
+      "draft": true,
       "links": [
         {
-          "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/difluid-microbalance-scale?variant=63749303337329",
-          "coupon": "ANKITA5"
+          "label": "Amazon",
+          "url": "https://link.amazon/B0bkSZ9j5"
         }
       ]
     }
