@@ -255,21 +255,21 @@
       ]
     },
     {
-      "id": "origami-kalita",
+      "id": "v60-knockoff",
       "category": "pour-over",
       "type": "Brewer",
-      "name": "Origami Ceramic Medium",
-      "tier": "Upgrade",
-      "price": 3500,
+      "name": "V60 knockoff",
+      "tier": "Starter",
+      "price": 500,
       "priceLabel": "",
-      "note": "Have both plastic and glass? New shapes to explore.",
-      "image": "https://www.benkibrewingtools.com/cdn/shop/products/5_976e980a-6f12-4fbf-834b-00c7f930ce16.jpg?v=1613220266&width=500",
+      "note": "The best for starting pour over journey",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61tp-oFKlQL._SL1254_.jpg",
       "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "Benki",
-          "url": "https://www.benkibrewingtools.com/products/origami-coffee-dripper"
+          "label": "Amazon",
+          "url": "https://link.amazon/B0ih8cG2K"
         }
       ]
     },
@@ -954,25 +954,6 @@
       "links": []
     },
     {
-      "id": "electric-gooseneck",
-      "category": "pour-over",
-      "type": "Kettle",
-      "name": "FELLOW STAGG PRO",
-      "tier": "Investment",
-      "price": 25000,
-      "priceLabel": "25000-30000",
-      "note": "One in lifetime purchase",
-      "image": "https://www.benkibrewingtools.com/cdn/shop/files/2_8.png?v=1754640360&width=1024",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Benki Brewing",
-          "url": "https://www.benkibrewingtools.com/products/fellow-stagg-ekg-electric-kettle-0-9l-copy"
-        }
-      ]
-    },
-    {
       "id": "cypher-pulse",
       "category": "pour-over",
       "type": "Kettle",
@@ -988,6 +969,25 @@
         {
           "label": "Cipher",
           "url": "https://cipherbrewing.com/products/pulse-2-0"
+        }
+      ]
+    },
+    {
+      "id": "electric-gooseneck",
+      "category": "pour-over",
+      "type": "Kettle",
+      "name": "FELLOW STAGG PRO",
+      "tier": "Investment",
+      "price": 25000,
+      "priceLabel": "25000-30000",
+      "note": "One in lifetime purchase",
+      "image": "https://www.benkibrewingtools.com/cdn/shop/files/2_8.png?v=1754640360&width=1024",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Benki Brewing",
+          "url": "https://www.benkibrewingtools.com/products/fellow-stagg-ekg-electric-kettle-0-9l-copy"
         }
       ]
     },
@@ -1052,21 +1052,21 @@
       ]
     },
     {
-      "id": "v60-knockoff",
+      "id": "origami-kalita",
       "category": "pour-over",
       "type": "Brewer",
-      "name": "V60 knockoff",
-      "tier": "Starter",
-      "price": 500,
+      "name": "Origami Ceramic Medium",
+      "tier": "Upgrade",
+      "price": 3500,
       "priceLabel": "",
-      "note": "The best for starting pour over journey",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61tp-oFKlQL._SL1254_.jpg",
+      "note": "Have both plastic and glass? New shapes to explore.",
+      "image": "https://www.benkibrewingtools.com/cdn/shop/products/5_976e980a-6f12-4fbf-834b-00c7f930ce16.jpg?v=1613220266&width=500",
       "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B0ih8cG2K"
+          "label": "Benki",
+          "url": "https://www.benkibrewingtools.com/products/origami-coffee-dripper"
         }
       ]
     },
