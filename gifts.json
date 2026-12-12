@@ -119,7 +119,7 @@
       "category": "pour-over",
       "type": "Grinder",
       "name": "Timemore C2S",
-      "tier": "Starter",
+      "tier": "Upgrade",
       "price": 4999,
       "priceLabel": "",
       "note": "My go-to grinder recommendation.",
@@ -139,26 +139,42 @@
       ]
     },
     {
-      "id": "timemore-c3",
+      "id": "1zpresso-q-air-manual-coffee-grinder",
       "category": "pour-over",
       "type": "Grinder",
-      "name": "1zpresso Q Series Manual",
+      "name": "1Zpresso Q-Air Manual Coffee Grinder",
       "tier": "Upgrade",
-      "price": 10000,
+      "price": null,
       "priceLabel": "",
-      "note": "",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61b94V9PHWL._SL1400_.jpg",
+      "note": "A grinder you would need upgrade until you go, nerd",
+      "image": "https://fixcoffee.shop/cdn/shop/files/Gemini_Generated_Image_jbdnmkjbdnmkjbdn.png?v=1757832697",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/1zpresso-q-series-manual-coffee-grinder",
+          "url": "https://coffeeplus.in/products/1zpresso-q-air-manual-coffee-grinder?_pos=1&_sid=ed2f1485a&_ss=r",
           "coupon": "ANKITA5"
-        },
+        }
+      ]
+    },
+    {
+      "id": "timemore-c3",
+      "category": "pour-over",
+      "type": "Grinder",
+      "name": "Timemore C5 Pro",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://fixcoffee.shop/cdn/shop/files/C5pro-5.webp?v=1764145197",
+      "pick": false,
+      "draft": false,
+      "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B07Im6UsU"
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/timemore-chestnut-c5-grinder?variant=62862816870769",
+          "coupon": "ANKITA5"
         }
       ]
     },
@@ -290,20 +306,6 @@
       "price": 2499,
       "priceLabel": "",
       "note": "No gooseneck yet? Control from day one.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
-    },
-    {
-      "id": "electric-gooseneck",
-      "category": "pour-over",
-      "type": "Kettle",
-      "name": "Electric gooseneck with temperature control",
-      "tier": "Upgrade",
-      "price": 6499,
-      "priceLabel": "",
-      "note": "Set it and pour.",
       "image": "",
       "pick": false,
       "draft": true,
@@ -971,6 +973,20 @@
       "links": []
     },
     {
+      "id": "electric-gooseneck",
+      "category": "pour-over",
+      "type": "Kettle",
+      "name": "Electric gooseneck with temperature control",
+      "tier": "Upgrade",
+      "price": 6499,
+      "priceLabel": "",
+      "note": "Set it and pour.",
+      "image": "",
+      "pick": false,
+      "draft": true,
+      "links": []
+    },
+    {
       "id": "cypher-pulse",
       "category": "pour-over",
       "type": "Kettle",
@@ -1096,26 +1112,6 @@
         {
           "label": "Araku",
           "url": "https://www.arakucoffee.in/products/hario-v60-immersion-dripper-switch-size-02?variant=48874625237312&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=23276545363&gbraid=0AAAAAqHcbNR9yIkG8ki7AQrv6bQYa5JWP&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKcAS2B5ETcgXNm6KfhM6leskLaLikGJFGH5grysWTmYuOBUx0zxYDhoCU4UQAvD_BwE"
-        }
-      ]
-    },
-    {
-      "id": "1zpresso-q-air-manual-coffee-grinder",
-      "category": "pour-over",
-      "type": "Grinder",
-      "name": "1Zpresso Q-Air Manual Coffee Grinder",
-      "tier": "Upgrade",
-      "price": null,
-      "priceLabel": "",
-      "note": "A grinder you would need upgrade until you go, nerd",
-      "image": "https://fixcoffee.shop/cdn/shop/files/Gemini_Generated_Image_jbdnmkjbdnmkjbdn.png?v=1757832697",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/1zpresso-q-air-manual-coffee-grinder?_pos=1&_sid=ed2f1485a&_ss=r",
-          "coupon": "ANKITA5"
         }
       ]
     }
