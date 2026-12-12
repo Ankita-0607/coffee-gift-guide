@@ -711,10 +711,15 @@
       "price": 799,
       "priceLabel": "",
       "note": "They're never enough.",
-      "image": "",
+      "image": "https://cdn.shopify.com/s/files/1/0778/8088/5284/files/HARIOV60CoffeeFilterBox.png?v=1794003331",
       "pick": true,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Hario",
+          "url": "https://harioindia.com/shop/products/hario-v60-filter-paper-02-box-of-100"
+        }
+      ]
     },
     {
       "id": "kruti-drip-bags",
@@ -1517,6 +1522,25 @@
         {
           "label": "Amazon",
           "url": "https://link.amazon/B0hwxo3SN"
+        }
+      ]
+    },
+    {
+      "id": "3-min-hourglass-sand-timer",
+      "category": "accessories",
+      "type": "Decorate",
+      "name": "3 min Hourglass Sand Timer",
+      "tier": "Starter",
+      "price": 350,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/314bsmp1JAL.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B08FNMfzD"
         }
       ]
     }
