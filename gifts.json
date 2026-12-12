@@ -478,11 +478,30 @@
       ]
     },
     {
+      "id": "fresco-moka-pot",
+      "category": "alt-brewers",
+      "type": "Moka pot",
+      "name": "Fresco Moka Pot",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "~2500",
+      "note": "Most beautiful and functional Moka pot",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71edjOviL7L._SL1500_.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B01GOUBYO"
+        }
+      ]
+    },
+    {
       "id": "bincoo-moka-3",
       "category": "alt-brewers",
       "type": "Moka pot",
       "name": "Bincoo 3-Cup Moka Pot",
-      "tier": "Starter",
+      "tier": "Upgrade",
       "price": 2723,
       "priceLabel": "~3000",
       "note": "A lovely first moka pot. On induction? Do the magnet test.",
@@ -494,25 +513,6 @@
           "label": "Coffee Plus",
           "url": "https://coffeeplus.in/products/stovetop-moka-pot-portable-3-cup-espresso-maker?srsltid=AY6E961Z7XtSP2rPxrxn9UfjiWKBYod7P2UO3wlrj5eQV2uaxN6dCSBM",
           "coupon": "ANKITA5"
-        }
-      ]
-    },
-    {
-      "id": "mhw-double-valve",
-      "category": "alt-brewers",
-      "type": "Moka pot",
-      "name": "MHW-3BOMBER Double Valve Moka Pot",
-      "tier": "Upgrade",
-      "price": 4933,
-      "priceLabel": "~5000",
-      "note": "For the friend who already has a basic one.",
-      "image": "https://fixcoffee.shop/cdn/shop/files/fc-hero-canon-v5-mhw-3bomber-double-valve-moka-pot-100ml.png?v=1787476794",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/mhw-3bomber-double-valve-moka-pot?srsltid=AY6E961GAIbUaYY6ENyH4MauPj5WJETxsaXkXRCbmDxwURAzPVM6Ca76"
         }
       ]
     },
@@ -555,40 +555,40 @@
       ]
     },
     {
-      "id": "velan-filter-davara",
+      "id": "vietnamese-phin",
       "category": "alt-brewers",
       "type": "South Indian filter",
-      "name": "Brass filter + davara tumbler set",
-      "tier": "Investment",
-      "price": 3000,
-      "priceLabel": "",
-      "note": "The full ritual. The pour is where the froth comes from.",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81aaMAHEgwL._SL1500_.jpg",
-      "pick": true,
-      "draft": false,
-      "links": [
-        {
-          "label": "Amazon",
-          "url": "https://link.amazon/B0hwxo3SN"
-        }
-      ]
-    },
-    {
-      "id": "bincoo-french-press",
-      "category": "alt-brewers",
-      "type": "French press",
-      "name": "Rosegold French Press",
+      "name": "Vietnamese Phin",
       "tier": "Starter",
-      "price": 1000,
+      "price": 700,
       "priceLabel": "",
-      "note": "Glass ones break sooner or later.",
-      "image": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/615HkJDiL6L._SL1254_.jpg",
       "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "Flipkart",
-          "url": "https://www.flipkart.com/upscale-upb450rg350-2-cups-coffee-maker/p/itm49218bb500597?pid=CMKFZYTMMGDDZTGG&lid=LSTCMKFZYTMMGDDZTGGUX6T8Q&marketplace=FLIPKART&q=french+press&store=j9e%2Fm38&srno=s_1_25&otracker=search&otracker1=search&fm=Search&iid=f387b941-8e8b-4a61-a74a-fde0e1767eb7.CMKFZYTMMGDDZTGG.SEARCH&ppt=sp&ppn=sp&ssid=ttg0ne8tds0000001797069083647&qH=ecf97269e5cd5e42&ov_redirect=true&ov_redirect=true"
+          "label": "Amazon",
+          "url": "https://link.amazon/B04AXEMs0"
+        }
+      ]
+    },
+    {
+      "id": "french-press",
+      "category": "alt-brewers",
+      "type": "French press",
+      "name": "French Press",
+      "tier": "Starter",
+      "price": 900,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81n7IDrecNL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B01uwcgKU"
         }
       ]
     },
@@ -1464,59 +1464,59 @@
       ]
     },
     {
-      "id": "fresco-moka-pot",
+      "id": "mhw-double-valve",
       "category": "alt-brewers",
       "type": "Moka pot",
-      "name": "Fresco Moka Pot",
+      "name": "MHW-3BOMBER Double Valve Moka Pot",
+      "tier": "Upgrade",
+      "price": 4933,
+      "priceLabel": "~5000",
+      "note": "For the friend who already has a basic one.",
+      "image": "https://fixcoffee.shop/cdn/shop/files/fc-hero-canon-v5-mhw-3bomber-double-valve-moka-pot-100ml.png?v=1787476794",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/mhw-3bomber-double-valve-moka-pot?srsltid=AY6E961GAIbUaYY6ENyH4MauPj5WJETxsaXkXRCbmDxwURAzPVM6Ca76"
+        }
+      ]
+    },
+    {
+      "id": "bincoo-french-press",
+      "category": "alt-brewers",
+      "type": "French press",
+      "name": "Rosegold French Press",
       "tier": "Starter",
-      "price": null,
-      "priceLabel": "~2500",
-      "note": "Most beautiful and functional Moka pot",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71edjOviL7L._SL1500_.jpg",
+      "price": 1000,
+      "priceLabel": "",
+      "note": "Glass ones break sooner or later.",
+      "image": "",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Flipkart",
+          "url": "https://www.flipkart.com/upscale-upb450rg350-2-cups-coffee-maker/p/itm49218bb500597?pid=CMKFZYTMMGDDZTGG&lid=LSTCMKFZYTMMGDDZTGGUX6T8Q&marketplace=FLIPKART&q=french+press&store=j9e%2Fm38&srno=s_1_25&otracker=search&otracker1=search&fm=Search&iid=f387b941-8e8b-4a61-a74a-fde0e1767eb7.CMKFZYTMMGDDZTGG.SEARCH&ppt=sp&ppn=sp&ssid=ttg0ne8tds0000001797069083647&qH=ecf97269e5cd5e42&ov_redirect=true&ov_redirect=true"
+        }
+      ]
+    },
+    {
+      "id": "velan-filter-davara",
+      "category": "alt-brewers",
+      "type": "South Indian filter",
+      "name": "Brass filter + davara tumbler set",
+      "tier": "Investment",
+      "price": 3000,
+      "priceLabel": "",
+      "note": "The full ritual. The pour is where the froth comes from.",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81aaMAHEgwL._SL1500_.jpg",
       "pick": true,
       "draft": false,
       "links": [
         {
           "label": "Amazon",
-          "url": "https://link.amazon/B01GOUBYO"
-        }
-      ]
-    },
-    {
-      "id": "french-press",
-      "category": "alt-brewers",
-      "type": "French press",
-      "name": "French Press",
-      "tier": "Starter",
-      "price": 900,
-      "priceLabel": "",
-      "note": "",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81n7IDrecNL._SL1500_.jpg",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Amazon",
-          "url": "https://link.amazon/B01uwcgKU"
-        }
-      ]
-    },
-    {
-      "id": "vietnamese-phin",
-      "category": "alt-brewers",
-      "type": "South Indian filter",
-      "name": "Vietnamese Phin",
-      "tier": "Starter",
-      "price": 700,
-      "priceLabel": "",
-      "note": "",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/615HkJDiL6L._SL1254_.jpg",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Amazon",
-          "url": "https://link.amazon/B04AXEMs0"
+          "url": "https://link.amazon/B0hwxo3SN"
         }
       ]
     }
