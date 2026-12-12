@@ -976,15 +976,20 @@
       "id": "cypher-pulse",
       "category": "pour-over",
       "type": "Kettle",
-      "name": "Cypher Pulse 2.0 (confirm name)",
-      "tier": "Investment",
+      "name": "Cipher Pulse 2.0",
+      "tier": "Upgrade",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "8000-9000",
       "note": "Hands down the best investment you can gift.",
-      "image": "",
+      "image": "https://cipherbrewing.com/cdn/shop/files/Pulse_2.0_Main_Image.jpg?v=1786009338&width=2048",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Cipher",
+          "url": "https://cipherbrewing.com/products/pulse-2-0"
+        }
+      ]
     },
     {
       "id": "glass-set",
