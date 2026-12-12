@@ -95,22 +95,21 @@
       ]
     },
     {
-      "id": "glass-set",
+      "id": "pour-over-coffee-maker-set",
       "category": "pour-over",
       "type": "Carafe",
-      "name": "Full glass dripper + server set",
+      "name": "Hario V60 Glass Brewing Kit",
       "tier": "Investment",
-      "price": null,
-      "priceLabel": "",
-      "note": "The star of their coffee bar.",
-      "image": "",
-      "pick": false,
-      "draft": true,
+      "price": 3500,
+      "priceLabel": "3000-3500",
+      "note": "Everything in one set , with glass brewer",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61GYmsOttwL._SL1500_.jpg",
+      "pick": true,
+      "draft": false,
       "links": [
         {
-          "label": "Store",
-          "url": "https://coffeeplus.in/products/bincoo-pour-over-coffee-dripper-set-glass?_pos=5&_sid=c5373f739&_ss=r",
-          "coupon": "ANKITA5"
+          "label": "Amazon",
+          "url": "https://link.amazon/B022pVjxk"
         }
       ]
     },
@@ -217,21 +216,21 @@
       ]
     },
     {
-      "id": "timemore-black-mirror",
+      "id": "timemore-dot-smart",
       "category": "pour-over",
       "type": "Scale",
-      "name": "MUVNA Psyche Mini Coffee Scale",
-      "tier": "Upgrade",
-      "price": 4993,
-      "priceLabel": "3500-4000",
-      "note": "The classic coffee scale.",
-      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
+      "name": "Timemore Dot Smart",
+      "tier": "Investment",
+      "price": 5000,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://www.timemore.com/cdn/shop/files/Dot-2.png?v=1793780887&width=1280",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/muvna-0-1g-high-precision-psyche-scale",
+          "url": "https://coffeeplus.in/products/timemore-mirror-dot-smart-coffee-scale",
           "coupon": "ANKITA5"
         }
       ]
@@ -992,40 +991,41 @@
       "links": []
     },
     {
-      "id": "pour-over-coffee-maker-set",
+      "id": "glass-set",
       "category": "pour-over",
       "type": "Carafe",
-      "name": "Hario V60 Glass Brewing Kit",
+      "name": "Full glass dripper + server set",
       "tier": "Investment",
-      "price": 3500,
-      "priceLabel": "3000-3500",
-      "note": "Everything in one set , with glass brewer",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61GYmsOttwL._SL1500_.jpg",
-      "pick": true,
-      "draft": false,
+      "price": null,
+      "priceLabel": "",
+      "note": "The star of their coffee bar.",
+      "image": "",
+      "pick": false,
+      "draft": true,
       "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B022pVjxk"
+          "label": "Store",
+          "url": "https://coffeeplus.in/products/bincoo-pour-over-coffee-dripper-set-glass?_pos=5&_sid=c5373f739&_ss=r",
+          "coupon": "ANKITA5"
         }
       ]
     },
     {
-      "id": "timemore-dot-smart",
+      "id": "timemore-black-mirror",
       "category": "pour-over",
       "type": "Scale",
-      "name": "Timemore Dot Smart",
-      "tier": "Investment",
-      "price": 5000,
-      "priceLabel": "",
-      "note": "",
-      "image": "https://www.timemore.com/cdn/shop/files/Dot-2.png?v=1793780887&width=1280",
+      "name": "MUVNA Psyche Mini Coffee Scale",
+      "tier": "Upgrade",
+      "price": 4993,
+      "priceLabel": "3500-4000",
+      "note": "The classic coffee scale.",
+      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/timemore-mirror-dot-smart-coffee-scale",
+          "url": "https://coffeeplus.in/products/muvna-0-1g-high-precision-psyche-scale",
           "coupon": "ANKITA5"
         }
       ]
