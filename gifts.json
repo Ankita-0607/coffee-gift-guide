@@ -468,10 +468,15 @@
       "price": null,
       "priceLabel": "",
       "note": "You can never have enough.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61UM4BH+VYL._SL1000_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0bIhrvcO"
+        }
+      ]
     },
     {
       "id": "bincoo-moka-3",
