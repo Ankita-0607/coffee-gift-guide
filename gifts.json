@@ -636,7 +636,7 @@
       "note": "Fits right inside the AeroPress plunger.",
       "image": "",
       "pick": false,
-      "draft": false,
+      "draft": true,
       "links": [
         {
           "label": "Coffee Plus",
