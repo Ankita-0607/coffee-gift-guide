@@ -317,25 +317,6 @@
       ]
     },
     {
-      "id": "cp-wdt",
-      "category": "espresso",
-      "type": "Prep tools",
-      "name": "WDT Tool With Magnetic Stand",
-      "tier": "Starter",
-      "price": 799,
-      "priceLabel": "~1000",
-      "note": "Clump-free pucks, every shot.",
-      "image": "https://cafistiq.com/cdn/shop/files/Cafistiq_WDT_Tool_with_Magnetic_Stand.png?v=1746790460",
-      "pick": true,
-      "draft": false,
-      "links": [
-        {
-          "label": "Cafistiq",
-          "url": "https://cafistiq.com/products/wdt-tool-with-magnetic-stand"
-        }
-      ]
-    },
-    {
       "id": "ikape-v3-tamper",
       "category": "espresso",
       "type": "Prep tools",
@@ -371,6 +352,26 @@
         {
           "label": "Amazon",
           "url": "https://link.amazon/B02kaA5by"
+        }
+      ]
+    },
+    {
+      "id": "ikape-2in1",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "IKAPE 2-in-1 Distributor & Tamper",
+      "tier": "Investment",
+      "price": 3690,
+      "priceLabel": "3000-4000",
+      "note": "Level and tamp in one go.",
+      "image": "https://ikapestore.com/cdn/shop/files/12_82e3556f-448b-4e7a-b7de-4ed18070a611.png?v=1731630778&width=3000",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/ikape-coffee-distributor-hand-tamper-2-in-1-adjustable-depth-espresso-distributor?srsltid=AY6E963xdQzAZWrsi2KL5U8HrFiyu4ddN_9O_MWnu46H34jPLkgrY2Xj",
+          "coupon": "ANKITA5"
         }
       ]
     },
@@ -1309,22 +1310,40 @@
       ]
     },
     {
-      "id": "ikape-2in1",
+      "id": "cp-wdt",
       "category": "espresso",
       "type": "Prep tools",
-      "name": "IKAPE 2-in-1 Distributor & Tamper",
-      "tier": "Investment",
-      "price": 3690,
-      "priceLabel": "3000-4000",
-      "note": "Level and tamp in one go.",
-      "image": "https://ikapestore.com/cdn/shop/files/12_82e3556f-448b-4e7a-b7de-4ed18070a611.png?v=1731630778&width=3000",
-      "pick": false,
+      "name": "WDT Tool With Magnetic Stand",
+      "tier": "Starter",
+      "price": 799,
+      "priceLabel": "~1000",
+      "note": "Clump-free pucks, every shot.",
+      "image": "https://cafistiq.com/cdn/shop/files/Cafistiq_WDT_Tool_with_Magnetic_Stand.png?v=1746790460",
+      "pick": true,
       "draft": false,
       "links": [
         {
-          "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/ikape-coffee-distributor-hand-tamper-2-in-1-adjustable-depth-espresso-distributor?srsltid=AY6E963xdQzAZWrsi2KL5U8HrFiyu4ddN_9O_MWnu46H34jPLkgrY2Xj",
-          "coupon": "ANKITA5"
+          "label": "Cafistiq",
+          "url": "https://cafistiq.com/products/wdt-tool-with-magnetic-stand"
+        }
+      ]
+    },
+    {
+      "id": "digital-dosing-cup-with-timer",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "Digital Dosing Cup with Timer",
+      "tier": "Upgrade",
+      "price": 1800,
+      "priceLabel": "1500-2000",
+      "note": "The best 3-in-1 dosing cup with timer and scale",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51gWk5YdeEL._SL1024_.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B01FkspXt"
         }
       ]
     }
