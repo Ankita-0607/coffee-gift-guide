@@ -198,26 +198,6 @@
       ]
     },
     {
-      "id": "muvna-psyche-mini",
-      "category": "pour-over",
-      "type": "Scale",
-      "name": "MUVNA Precision Psyche Mini",
-      "tier": "Starter",
-      "price": 5000,
-      "priceLabel": "",
-      "note": "Compact and accurate. Always pick rechargeable.",
-      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
-      "pick": false,
-      "draft": true,
-      "links": [
-        {
-          "label": "Coffee Plus",
-          "url": "https://coffeeplus.in/products/muvna-precision-psyche-scale",
-          "coupon": "ANKITA5"
-        }
-      ]
-    },
-    {
       "id": "timemore-black-mirror",
       "category": "pour-over",
       "type": "Scale",
@@ -226,10 +206,15 @@
       "price": 4993,
       "priceLabel": "",
       "note": "The classic coffee scale.",
-      "image": "",
-      "pick": true,
-      "draft": true,
-      "links": []
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61sioyiSzJL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B054b9Izt"
+        }
+      ]
     },
     {
       "id": "mhw-cube-pro-max",
