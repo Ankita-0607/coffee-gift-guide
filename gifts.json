@@ -1142,7 +1142,7 @@
       "category": "pour-over",
       "type": "Serve",
       "name": "Bincoo Dripper Set",
-      "tier": "",
+      "tier": "Investment",
       "price": null,
       "priceLabel": "6000-7000",
       "note": "The star of the counter",
@@ -1153,6 +1153,44 @@
         {
           "label": "Amazon",
           "url": "https://link.amazon/B0iFqrcm7"
+        }
+      ]
+    },
+    {
+      "id": "gooseneck-kettle",
+      "category": "pour-over",
+      "type": "Kettle",
+      "name": "Gooseneck kettle",
+      "tier": "Starter",
+      "price": 899,
+      "priceLabel": "500-1000",
+      "note": "When you are just starting out",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Lo5bZaW3L._SL1254_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B00IcCb7Q"
+        }
+      ]
+    },
+    {
+      "id": "the-dripper-set",
+      "category": "pour-over",
+      "type": "Serve",
+      "name": "The dripper set",
+      "tier": "Investment",
+      "price": null,
+      "priceLabel": "5000-6000",
+      "note": "The most exquisite looking set",
+      "image": "https://shaze.in/cdn/shop/files/dripper-gold.jpg?v=1764060775",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Shaze",
+          "url": "https://shaze.in/products/the-dripper?variant=48590730953022&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=google&utm_medium=cpc&utm_campaign=shopping_24300527436&utm_content=201371117675&utm_term=2434980410097&device=c&network=g&utm_term=&utm_campaign=&utm_source=adwords&utm_medium=ppc&hsa_acc=2901078737&hsa_cam=24300527436&hsa_grp=201371117675&hsa_ad=826593585323&hsa_src=g&hsa_tgt=pla-2434980410097&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=24300527436&gbraid=0AAAAAC6fXZVG4fath2ezfRVk8ntr1jU6f&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKb1MYFnoM4ATpzeInr9zlIep18vAMqrVteUAk4MZ-Vs-ixYjFjFHSRoC5rQQAvD_BwE"
         }
       ]
     }
