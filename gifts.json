@@ -198,6 +198,25 @@
       ]
     },
     {
+      "id": "hoffen-coffee-scale",
+      "category": "pour-over",
+      "type": "Scale",
+      "name": "Hoffen Coffee Scale",
+      "tier": "Starter",
+      "price": 999,
+      "priceLabel": "",
+      "note": "Battery operated Scale for beginners",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/313SCZswZZL.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0b0vKxdL"
+        }
+      ]
+    },
+    {
       "id": "timemore-black-mirror",
       "category": "pour-over",
       "type": "Scale",
@@ -216,20 +235,6 @@
           "coupon": "ANKITA5"
         }
       ]
-    },
-    {
-      "id": "mhw-cube-pro-max",
-      "category": "pour-over",
-      "type": "Scale",
-      "name": "MHW-3BOMBER Cube 3.0 Pro Max",
-      "tier": "Investment",
-      "price": 7890,
-      "priceLabel": "",
-      "note": "The fancy one.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
     },
     {
       "id": "cp-glass-dripper",
@@ -1006,23 +1011,18 @@
       ]
     },
     {
-      "id": "hoffen-coffee-scale",
+      "id": "mhw-cube-pro-max",
       "category": "pour-over",
       "type": "Scale",
-      "name": "Hoffen Coffee Scale",
-      "tier": "Starter",
-      "price": 999,
+      "name": "MHW-3BOMBER Cube 3.0 Pro Max",
+      "tier": "Investment",
+      "price": 7890,
       "priceLabel": "",
-      "note": "Battery operated Scale for beginners",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/313SCZswZZL.jpg",
-      "pick": true,
-      "draft": false,
-      "links": [
-        {
-          "label": "Amazon",
-          "url": "https://link.amazon/B0b0vKxdL"
-        }
-      ]
+      "note": "The fancy one.",
+      "image": "",
+      "pick": false,
+      "draft": true,
+      "links": []
     },
     {
       "id": "timemore-dot-smart",
@@ -1054,8 +1054,8 @@
       "priceLabel": "",
       "note": "USB Rechargeable, Platform, Tare & Dual Timer, LED Touch Display",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NiBX68QQL._SL1080_.jpg",
-      "pick": true,
-      "draft": false,
+      "pick": false,
+      "draft": true,
       "links": [
         {
           "label": "Amazon",
