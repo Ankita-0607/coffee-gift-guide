@@ -1308,6 +1308,25 @@
           "url": "https://link.amazon/B08OKi0VI"
         }
       ]
+    },
+    {
+      "id": "coffee-leveler-and-tamper-58mm",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "Coffee Leveler and Tamper 58mm",
+      "tier": "",
+      "price": null,
+      "priceLabel": "~1500",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61H6hBbK4gL._SL1024_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B02kaA5by"
+        }
+      ]
     }
   ],
   "coupons": []
