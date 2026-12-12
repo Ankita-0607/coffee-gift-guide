@@ -301,43 +301,59 @@
       "id": "espressa-wood-tamper",
       "category": "espresso",
       "type": "Prep tools",
-      "name": "Espressa Wood Tamper 58mm",
+      "name": "58mm Espresso Tamper",
       "tier": "Starter",
-      "price": 990,
-      "priceLabel": "",
+      "price": 947,
+      "priceLabel": "~1000",
       "note": "Match their portafilter size.",
       "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0fthGAjB"
+        }
+      ]
     },
     {
       "id": "cp-wdt",
       "category": "espresso",
       "type": "Prep tools",
-      "name": "Coffee Plus Aluminium WDT Tool",
-      "tier": "Upgrade",
-      "price": 2923,
-      "priceLabel": "",
+      "name": "WDT Tool With Magnetic Stand",
+      "tier": "Starter",
+      "price": 799,
+      "priceLabel": "~1000",
       "note": "Clump-free pucks, every shot.",
       "image": "",
       "pick": true,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Cafistiq",
+          "url": "https://cafistiq.com/products/wdt-tool-with-magnetic-stand"
+        }
+      ]
     },
     {
       "id": "ikape-v3-tamper",
       "category": "espresso",
       "type": "Prep tools",
-      "name": "IKAPE V3 Calibrated Tamper",
+      "name": "Spring Loaded Coffee Tamper",
       "tier": "Upgrade",
-      "price": 3523,
-      "priceLabel": "",
+      "price": 1999,
+      "priceLabel": "~2000",
       "note": "Same pressure every time.",
       "image": "",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Fix Coffee",
+          "url": "https://fixcoffee.shop/products/fix-coffee-spring-loaded-tamper",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "ikape-2in1",
@@ -346,12 +362,18 @@
       "name": "IKAPE 2-in-1 Distributor & Tamper",
       "tier": "Investment",
       "price": 3690,
-      "priceLabel": "",
+      "priceLabel": "3000-4000",
       "note": "Level and tamp in one go.",
-      "image": "",
+      "image": "https://ikapestore.com/cdn/shop/files/12_82e3556f-448b-4e7a-b7de-4ed18070a611.png?v=1731630778&width=3000",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/ikape-coffee-distributor-hand-tamper-2-in-1-adjustable-depth-espresso-distributor?srsltid=AY6E963xdQzAZWrsi2KL5U8HrFiyu4ddN_9O_MWnu46H34jPLkgrY2Xj",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "ikape-knock-box",
