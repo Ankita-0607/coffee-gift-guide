@@ -399,15 +399,21 @@
       "id": "espressa-pitcher",
       "category": "espresso",
       "type": "Milk pitcher",
-      "name": "Espressa SS Commercial Milk Pitcher",
+      "name": "Milk Pitcher 350ml",
       "tier": "Starter",
-      "price": 1223,
-      "priceLabel": "",
+      "price": 999,
+      "priceLabel": "~1000",
       "note": "A solid first pitcher.",
       "image": "",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Fix coffee",
+          "url": "https://fixcoffee.shop/products/milk-pitcher-350ml",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "mhw-latte-pitcher",
@@ -415,27 +421,43 @@
       "type": "Milk pitcher",
       "name": "MHW-3BOMBER Latte Art Pitcher 5.0",
       "tier": "Upgrade",
-      "price": 2723,
-      "priceLabel": "",
+      "price": null,
+      "priceLabel": "~3000",
       "note": "The best way to practise their latte art.",
       "image": "",
-      "pick": true,
-      "draft": true,
-      "links": []
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Fix Coffee",
+          "url": "https://fixcoffee.shop/products/mhw-3bomber-latte-art-pitcher-5-0-glossy?variant=54198878568607&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=google&utm_medium=cpc&utm_campaign=fixcoffee_sgd_pmax&utm_id=21677667548&utm_content=6538242506&gad_source=1&gad_campaignid=21671247246&gbraid=0AAAAA-Awzoal4-kZyyKt3rZ65RHIru5KO&gclid=CjwKCAiA_vPYBhA4EiwAiexW8tjM0s3hETo_Q9vuLSVMo3oRWjO8QhYnWP51HBpUByMkfYbPUSrVJBoCLRgQAvD_BwE",
+          "coupon": "ANKITA5"
+        },
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/mhw-3bomber-latte-art-pitcher-5-0-glossy?variant=62778048217457",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "extra-portafilter",
       "category": "espresso",
       "type": "Portafilter",
       "name": "Extra portafilter",
-      "tier": "",
+      "tier": "Investment",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "3000-3500",
       "note": "Match their machine and size.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51NGptiGYYL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.in/Grouphead-Portafilter-Detachable-Bottomless-Extraction/dp/B0H8SZSSSF/ref=asc_df_B0H8SZSSSF?mcid=38c8b899a9483171b186ff92ed51cc33&tag=googleshopdes-21&linkCode=df0&hvadid=709962165344&hvpos=&hvnetw=g&hvrand=12202729671057254923&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062139&hvtargid=pla-2507453079559&hvcampaign=21592443062&psc=1&hvocijid=12202729671057254923-B0H8SZSSSF-&hvexpln=0&gad_source=1"
+        }
+      ]
     },
     {
       "id": "cleaning-tablets",
@@ -1241,6 +1263,44 @@
         {
           "label": "Amazon",
           "url": "https://www.amazon.in/Teyearlife-Portafilters-Accessories-Organizer-Adjustable/dp/B0DYVLJW6S/ref=asc_df_B0DYVLJW6S?mcid=f842c83abbac3d91a14265cc4f6cc1d4&tag=googleshopdes-21&linkCode=df0&hvadid=710153233331&hvpos=&hvnetw=g&hvrand=18153536359775859562&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062139&hvtargid=pla-2421887449836&hvcampaign=21600928795&psc=1&hvocijid=18153536359775859562-B0DYVLJW6S-&hvexpln=0&gad_source=1"
+        }
+      ]
+    },
+    {
+      "id": "espresso-tamping-station-organizer",
+      "category": "espresso",
+      "type": "Knock box",
+      "name": "Espresso Tamping Station Organizer",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "3000-3500",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/6193YIqy7HL._SL1000_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amzon",
+          "url": "https://www.amazon.in/Organizer-Adjustable-Compatible-Portafilter-Accessories/dp/B0F8GK1F3Q/ref=sr_1_37?crid=21R9YCS19SKCT&dib=eyJ2IjoiMSJ9.4YlGzZlOiTpQ4Bw7aHOaNQP-md11-_gjGlKNrq8BV5KZHGS1DgL6UF6pbA4BnVKO-ncYk5kTugqqkdTXQwlgfVp6XI0ufM2UPmCgWhtakPZfRyDRbqrJftPs6SVYnYWxewCL-F_ZePz7k_pTuw4s6mB_pPcDOb8EfTW-2YqphyGeMazeGvrlmA3A6TTMrRaozXuAXjoXz1IzBGICWBYySA.x9METSH0P5RDl6RrNjJzH2QjsiHhDWJFp_8L6LQKSpc&dib_tag=se&keywords=tamping+station&qid=1797063000&sprefix=tamping+statio%2Caps%2C270&sr=8-37&xpid=NEhCxpGRLgJl4"
+        }
+      ]
+    },
+    {
+      "id": "pitcher",
+      "category": "espresso",
+      "type": "Milk pitcher",
+      "name": "Pitcher",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "~2000",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51naoT-9imL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B08OKi0VI"
         }
       ]
     }
