@@ -201,18 +201,19 @@
       "id": "timemore-black-mirror",
       "category": "pour-over",
       "type": "Scale",
-      "name": "Timemore Black Mirror Basic 3.0",
+      "name": "MUVNA Psyche Mini Coffee Scale",
       "tier": "Upgrade",
       "price": 4993,
-      "priceLabel": "",
+      "priceLabel": "3500-4000",
       "note": "The classic coffee scale.",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61sioyiSzJL._SL1500_.jpg",
+      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-psyche-mini-coffee-scale-black.jpg?v=1796886823&width=3840",
       "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "Amazon",
-          "url": "https://link.amazon/B054b9Izt"
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/muvna-0-1g-high-precision-psyche-scale",
+          "coupon": "ANKITA5"
         }
       ]
     },
