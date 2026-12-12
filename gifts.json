@@ -56,6 +56,25 @@
       ]
     },
     {
+      "id": "v60-coffee-server",
+      "category": "pour-over",
+      "type": "Carafe",
+      "name": "V60 Coffee Server",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "",
+      "note": "A server that will last you forever",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NBB3H4jHL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B09xOvz7V"
+        }
+      ]
+    },
+    {
       "id": "hill-server",
       "category": "pour-over",
       "type": "Carafe",
@@ -285,20 +304,6 @@
       "price": 6499,
       "priceLabel": "",
       "note": "Set it and pour.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
-    },
-    {
-      "id": "cypher-pulse",
-      "category": "pour-over",
-      "type": "Kettle",
-      "name": "Cypher Pulse 2.0 (confirm name)",
-      "tier": "Investment",
-      "price": null,
-      "priceLabel": "",
-      "note": "Hands down the best investment you can gift.",
       "image": "",
       "pick": false,
       "draft": true,
@@ -966,23 +971,18 @@
       "links": []
     },
     {
-      "id": "v60-coffee-server",
+      "id": "cypher-pulse",
       "category": "pour-over",
-      "type": "Carafe",
-      "name": "V60 Coffee Server",
-      "tier": "Upgrade",
+      "type": "Kettle",
+      "name": "Cypher Pulse 2.0 (confirm name)",
+      "tier": "Investment",
       "price": null,
       "priceLabel": "",
-      "note": "A server that will last you forever",
-      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NBB3H4jHL._SL1500_.jpg",
+      "note": "Hands down the best investment you can gift.",
+      "image": "",
       "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Amazon",
-          "url": "https://link.amazon/B09xOvz7V"
-        }
-      ]
+      "draft": true,
+      "links": []
     },
     {
       "id": "pour-over-coffee-maker-set",
