@@ -1403,6 +1403,25 @@
           "url": "https://link.amazon/B06mNAe1z"
         }
       ]
+    },
+    {
+      "id": "knock-box",
+      "category": "espresso",
+      "type": "Knock box",
+      "name": "Knock Box",
+      "tier": "",
+      "price": null,
+      "priceLabel": "",
+      "note": "Budget Friendly Knockbox",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61z2Wuht-yL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.in/Street27-Espresso-Knock-Box-Removable/dp/B0GN95JKJ7/ref=sr_1_14?crid=2EKKYFXUXEWZS&dib=eyJ2IjoiMSJ9.M1vpuz4lMEF9Wu3CG_JtUlk0XK3DwZElZiKmw6L4n2B9zNQtPkLEttBcJZU-kjkjM8lzbuMGuJaWFf_uJ4m2c0rsa-PMJaGO7HTtQl6bDlqAHw9ULppoziVDuwCsLYhc5QXB13vVg3bseJVzvha0fovjwzvsG6sR_aCvPb62HOkAiCGLi72s4mQrSW4jXG9rrLBRO8d7bbO6rBHXAZfgoriB_YiJa1DZjTdvwMUQVjY.RUCLmP-uO-8NmBnA-3Opikwt1YKdTMH3mSLUkVPi9w8&dib_tag=se&keywords=doser+coffee&qid=1797064685&sprefix=doser+coffee%2Caps%2C290&sr=8-14"
+        }
+      ]
     }
   ],
   "coupons": []
