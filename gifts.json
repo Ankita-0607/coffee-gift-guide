@@ -994,15 +994,15 @@
     {
       "id": "glass-set",
       "category": "pour-over",
-      "type": "Carafe",
+      "type": "Serve",
       "name": "Full glass dripper + server set",
       "tier": "Investment",
       "price": null,
       "priceLabel": "",
       "note": "The star of their coffee bar.",
-      "image": "",
+      "image": "https://mobileimages.lowes.com/productimages/c599f558-d848-4fe7-9619-f3ed1772d6ab/90472748.jpeg?size=pdhism",
       "pick": false,
-      "draft": true,
+      "draft": false,
       "links": [
         {
           "label": "Store",
