@@ -120,6 +120,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
         <div><label for="filterText">Search</label><input type="text" id="filterText" placeholder="Name or type" autocomplete="off"></div>
         <div><button type="button" class="ghost" id="btnNew">+ New product</button></div>
       </div>
+      <p class="help">↑ ↓ set the order products appear on the guide, within the same type (e.g. among Grinders). The first 4 “My picks” in a category show in “My top picks”.</p>
       <div id="itemList" style="margin-top:12px"></div>
     </section>
 
@@ -348,8 +349,9 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
   /* ---------- list ---------- */
   function move(it,dir){
     var idx=data.items.indexOf(it),j=idx+dir;
-    while(j>=0&&j<data.items.length&&data.items[j].category!==it.category)j+=dir;
-    if(j<0||j>=data.items.length)return;
+    var sameGroup=function(x){return x.category===it.category&&(x.type||'').trim().toLowerCase()===(it.type||'').trim().toLowerCase()};
+    while(j>=0&&j<data.items.length&&!sameGroup(data.items[j]))j+=dir;
+    if(j<0||j>=data.items.length){setStatus(dir<0?'Already first in '+(it.type||'its group'):'Already last in '+(it.type||'its group'),dirty?'dirty':'');return}
     data.items[idx]=data.items[j];data.items[j]=it;markDirty();renderList();
   }
   function renderList(){
