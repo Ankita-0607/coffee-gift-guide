@@ -1107,6 +1107,25 @@
           "url": "https://link.amazon/B0bkSZ9j5"
         }
       ]
+    },
+    {
+      "id": "timemore-crystal-eye-brewing-set",
+      "category": "pour-over",
+      "type": "Serve",
+      "name": "Timemore Crystal Eye Brewing Set",
+      "tier": "Investment",
+      "price": null,
+      "priceLabel": "4000-5000",
+      "note": "",
+      "image": "https://brewinggadgets.in/cdn/shop/files/clear-eye-dripper-White.webp?v=1765698782",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee plus",
+          "url": "https://coffeeplus.in/products/timemore-crystal-eye-brewing-set-india-coffeeplus?variant=62890652402033"
+        }
+      ]
     }
   ],
   "coupons": []
