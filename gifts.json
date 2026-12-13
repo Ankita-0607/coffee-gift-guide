@@ -1834,7 +1834,7 @@
       "priceLabel": "",
       "note": "",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/514ZAnl+W-L._SL1500_.jpg",
-      "pick": false,
+      "pick": true,
       "draft": false,
       "links": [
         {
@@ -1962,7 +1962,7 @@
       "priceLabel": "",
       "note": "",
       "image": "https://blaconyx.com/cdn/shop/files/92A88A05-B817-4C84-956E-3DBBE18DEF7B.jpg?v=1768732754",
-      "pick": false,
+      "pick": true,
       "draft": false,
       "links": [
         {
