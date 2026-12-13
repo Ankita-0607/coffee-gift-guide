@@ -1970,6 +1970,25 @@
           "url": "https://blaconyx.com/products/enamel-pins-coffee-bean"
         }
       ]
+    },
+    {
+      "id": "barista-pin",
+      "category": "accessories",
+      "type": "Merch",
+      "name": "Barista Pin",
+      "tier": "Starter",
+      "price": 450,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://blaconyx.com/cdn/shop/files/37B3D5EF-028E-4582-B12C-F9EFBED34444.png?v=1768732754&width=1346",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "blaconyx",
+          "url": "https://blaconyx.com/products/enamel-pins-barista"
+        }
+      ]
     }
   ],
   "coupons": []
