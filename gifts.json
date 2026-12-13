@@ -1789,6 +1789,25 @@
           "url": "https://link.amazon/B0ikqab8U"
         }
       ]
+    },
+    {
+      "id": "tds-meter-water-quality-tester",
+      "category": "accessories",
+      "type": "Organise",
+      "name": "TDS Meter | Water Quality Tester |",
+      "tier": "Starter",
+      "price": 140,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/514ZAnl+W-L._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0aLI8o5z"
+        }
+      ]
     }
   ],
   "coupons": []
