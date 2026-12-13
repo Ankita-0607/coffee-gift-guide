@@ -1751,6 +1751,44 @@
           "url": "https://link.amazon/B06di6Ecv"
         }
       ]
+    },
+    {
+      "id": "cold-brew-cloth-bags",
+      "category": "accessories",
+      "type": "Organise",
+      "name": "Cold brew Cloth bags",
+      "tier": "Starter",
+      "price": 200,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81tmg9xoZcL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0iUxksyh"
+        }
+      ]
+    },
+    {
+      "id": "professional-heavy-duty-rubber-bar-mat-s",
+      "category": "bar-setup",
+      "type": "Organise",
+      "name": "Professional Heavy Duty Rubber Bar Mat (Set of 3)",
+      "tier": "Starter",
+      "price": 1200,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81aQ6f+2hrL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0ikqab8U"
+        }
+      ]
     }
   ],
   "coupons": []
