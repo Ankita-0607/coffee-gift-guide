@@ -1060,7 +1060,7 @@
       "priceLabel": "~1000",
       "note": "So they can run their own house café.",
       "image": "https://blaconyx.com/cdn/shop/files/BlaconyxApron-4.jpg?v=1696249561",
-      "pick": false,
+      "pick": true,
       "draft": false,
       "links": [
         {
@@ -1905,7 +1905,7 @@
       "priceLabel": "~3500",
       "note": "",
       "image": "https://brewinggadgets.in/cdn/shop/files/78761960_a_2_1024x1024_2x_58e11f55-aa50-4e42-a5d0-a024991b7c8c.webp?v=1753944921",
-      "pick": true,
+      "pick": false,
       "draft": false,
       "links": [
         {
