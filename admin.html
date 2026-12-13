@@ -42,6 +42,11 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
 @media (max-width:560px){.linkrow,.couponrow{grid-template-columns:1fr;padding-bottom:8px;border-bottom:1px dashed var(--line)}}
 .tag.coupon{background:#FBF6EF;color:var(--accent);border:1px dashed var(--accent)}
 .catrow{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:8px}
+.liverow{display:grid;grid-template-columns:minmax(180px,1fr) 1.4fr;gap:8px;align-items:center;border-top:1px solid var(--line);padding:4px 0 10px}
+.liverow:first-child{border-top:none}
+.liverow .check{margin-top:6px}
+.liverow input:disabled{background:#F2F0EB;color:#8C8C8C}
+@media (max-width:560px){.liverow{grid-template-columns:1fr}}
 .savebar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 16px}
 .savebar .in{max-width:860px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #status{flex:1 1 200px;font-size:14px;color:var(--muted)}
@@ -80,6 +85,12 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
   </section>
 
   <div id="editor" class="hidden">
+    <section class="panel">
+      <h2>Live categories</h2>
+      <p class="help">Untick a category to grey it out on the guide. Its tab stays visible but can’t be opened. The note shows on the greyed tab, e.g. “Out Wed 16 Dec”.</p>
+      <div id="liveRows"></div>
+    </section>
+
     <section class="panel" id="formPanel" aria-labelledby="formTitle">
       <h2 id="formTitle">Add a product</h2>
       <form id="itemForm" novalidate>
@@ -104,7 +115,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
         <p class="help">Coupon code is optional. Leave it empty and a store-wide code from Page settings is used automatically.</p>
         <div id="linkRows"></div>
         <button type="button" class="ghost small" id="btnAddLink" style="margin-top:8px">+ Add a link</button>
-        <label class="check"><input type="checkbox" id="fPick"> My pick (shows in “My top picks”, up to 4 per category)</label>
+        <label class="check"><input type="checkbox" id="fPick"> My pick (shows in “My top picks”, up to 8 per category, 4 per row)</label>
         <label class="check"><input type="checkbox" id="fDraft"> Draft (hidden from the public page)</label>
         <p class="err-msg hidden" id="formErr" role="alert"></p>
         <div class="btns">
@@ -121,7 +132,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
         <div><label for="filterText">Search</label><input type="text" id="filterText" placeholder="Name or type" autocomplete="off"></div>
         <div><button type="button" class="ghost" id="btnNew">+ New product</button></div>
       </div>
-      <p class="help">↑ ↓ set the order products appear on the guide, within the same type (e.g. among Grinders). The first 4 “My picks” in a category show in “My top picks”.</p>
+      <p class="help">↑ ↓ set the order products appear on the guide, within the same type (e.g. among Grinders). The first 8 “My picks” in a category show in “My top picks”.</p>
       <div id="itemList" style="margin-top:12px"></div>
     </section>
 
@@ -251,7 +262,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     var f=$('fCategory'),fc=$('filterCat'),keepF=f.value,keepFc=fc.value;
     f.innerHTML='';fc.innerHTML='';
     fc.appendChild(el('option',{value:'',text:'All categories'}));
-    data.categories.forEach(function(c){f.appendChild(el('option',{value:c.id,text:c.name}));fc.appendChild(el('option',{value:c.id,text:c.name}))});
+    data.categories.forEach(function(c){f.appendChild(el('option',{value:c.id,text:c.name}));fc.appendChild(el('option',{value:c.id,text:c.name+(c.live===false?' (coming soon)':'')}))});
     if(keepF)f.value=keepF;if(keepFc)fc.value=keepFc;
     var types={};data.items.forEach(function(i){if(i.type)types[i.type]=1});
     var dl=$('typeList');dl.innerHTML='';Object.keys(types).sort().forEach(function(t){dl.appendChild(el('option',{value:t}))});
@@ -285,6 +296,19 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
       name.addEventListener('input',function(){c.name=name.value;refreshCats();renderList();markDirty()});
       blurb.addEventListener('input',function(){c.blurb=blurb.value;markDirty()});
       box.appendChild(el('div',{class:'catrow'},[name,blurb]));
+    });
+    renderLiveRows();
+  }
+  function renderLiveRows(){
+    var box=$('liveRows');box.innerHTML='';
+    data.categories.forEach(function(c){
+      var id='live-'+c.id;
+      var cb=el('input',{type:'checkbox',id:id});cb.checked=c.live!==false;
+      var note=el('input',{type:'text',placeholder:'Coming soon note (optional)','aria-label':'Coming soon note for '+c.name,autocomplete:'off'});
+      note.value=c.soon||'';note.disabled=cb.checked;
+      cb.addEventListener('change',function(){c.live=cb.checked;note.disabled=cb.checked;refreshCats();markDirty()});
+      note.addEventListener('input',function(){c.soon=note.value.trim();markDirty()});
+      box.appendChild(el('div',{class:'liverow'},[el('label',{class:'check',for:id},[cb,c.name]),note]));
     });
   }
   ['sTitle','sIntro','sHandle','sUpdated','sInsta','sLinktree','sAmazon'].forEach(function(id){
@@ -357,7 +381,7 @@ button.small{padding:6px 10px;min-height:40px;font-size:14px}
     var picks=data.items.filter(function(x){return x.category===item.category&&x.pick&&!x.draft}).length;
     markDirty();refreshCats();resetForm();renderList();
     if(!item.pick)picks=0;
-    setStatus(picks>4?'Unsaved changes · Note: more than 4 picks in '+catName(item.category)+', only the first 4 show':'Unsaved changes',picks>4?'err':'dirty');
+    setStatus(picks>8?'Unsaved changes · Note: more than 8 picks in '+catName(item.category)+', only the first 8 show':'Unsaved changes',picks>8?'err':'dirty');
   });
 
   /* ---------- list ---------- */
