@@ -1872,7 +1872,7 @@
       "priceLabel": "2000-5000",
       "note": "By my friend @ameyswift.",
       "image": "",
-      "pick": true,
+      "pick": false,
       "draft": false,
       "links": []
     },
