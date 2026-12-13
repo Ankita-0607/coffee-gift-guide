@@ -1597,21 +1597,21 @@
       ]
     },
     {
-      "id": "coffee-pin",
+      "id": "coffee-bean-pin",
       "category": "accessories",
       "type": "Merch",
-      "name": "Coffee pin",
+      "name": "Coffee Bean Pin",
       "tier": "Starter",
-      "price": 150,
+      "price": 450,
       "priceLabel": "",
       "note": "",
-      "image": "https://dotbadges.com/wp-content/uploads/2025/01/Coffee.webp",
-      "pick": false,
+      "image": "https://blaconyx.com/cdn/shop/files/92A88A05-B817-4C84-956E-3DBBE18DEF7B.jpg?v=1768732754",
+      "pick": true,
       "draft": false,
       "links": [
         {
-          "label": "Dot Badges",
-          "url": "https://dotbadges.com/product/coffee-brooch-enamel-pin/"
+          "label": "blaconyx",
+          "url": "https://blaconyx.com/products/enamel-pins-coffee-bean"
         }
       ]
     },
@@ -1953,21 +1953,21 @@
       ]
     },
     {
-      "id": "coffee-bean-pin",
+      "id": "coffee-pin",
       "category": "accessories",
       "type": "Merch",
-      "name": "Coffee Bean Pin",
+      "name": "Coffee pin",
       "tier": "Starter",
-      "price": 450,
+      "price": 150,
       "priceLabel": "",
       "note": "",
-      "image": "https://blaconyx.com/cdn/shop/files/92A88A05-B817-4C84-956E-3DBBE18DEF7B.jpg?v=1768732754",
-      "pick": true,
+      "image": "https://dotbadges.com/wp-content/uploads/2025/01/Coffee.webp",
+      "pick": false,
       "draft": false,
       "links": [
         {
-          "label": "blaconyx",
-          "url": "https://blaconyx.com/products/enamel-pins-coffee-bean"
+          "label": "Dot Badges",
+          "url": "https://dotbadges.com/product/coffee-brooch-enamel-pin/"
         }
       ]
     },
