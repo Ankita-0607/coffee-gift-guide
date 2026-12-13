@@ -889,7 +889,7 @@
       "note": "Every tool has a home.",
       "image": "https://cdn.shopify.com/s/files/1/0929/4128/7793/files/PDP-Bincoo_Multifunctional_Storage_Tamping_Station_8.webp?v=1768155457",
       "pick": false,
-      "draft": true,
+      "draft": false,
       "links": [
         {
           "label": "Coffee Plus",
@@ -902,29 +902,39 @@
       "id": "cp-pour-over-stand",
       "category": "bar-setup",
       "type": "Organise",
-      "name": "Coffee Plus Pour-over Stand",
+      "name": "Coffee Drip Station",
       "tier": "Investment",
-      "price": 4690,
-      "priceLabel": "",
+      "price": null,
+      "priceLabel": "3500-4000",
       "note": "A proper dripping station.",
-      "image": "",
+      "image": "https://cafistiq.com/cdn/shop/files/2.png?v=1766582270&width=990",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Cafistiq",
+          "url": "https://cafistiq.com/products/cafistiq-coffee-drip-station?variant=47779197780190"
+        }
+      ]
     },
     {
       "id": "cup-organiser",
       "category": "bar-setup",
       "type": "Organise",
-      "name": "Cup & tray organiser",
+      "name": "Cup organiser",
       "tier": "",
-      "price": null,
+      "price": 299,
       "priceLabel": "",
       "note": "",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71gwOQMsy8L._SL1254_.jpg",
       "pick": false,
       "draft": true,
-      "links": []
+      "links": [
+        {
+          "label": "Amzon",
+          "url": "https://link.amazon/B0gfYp8Nr"
+        }
+      ]
     },
     {
       "id": "bar-mat",
@@ -961,12 +971,17 @@
       "name": "Coffee frames & posters",
       "tier": "",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "200-500",
       "note": "",
-      "image": "",
+      "image": "https://images.meesho.com/images/products/975485441/nudkg_512.avif?width=512",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Meesho",
+          "url": "https://www.meesho.com/photo-frame/p/g4s1dt"
+        }
+      ]
     },
     {
       "id": "miniatures",
