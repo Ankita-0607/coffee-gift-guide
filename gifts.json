@@ -12,7 +12,8 @@
     {
       "id": "pour-over",
       "name": "Pour-over",
-      "blurb": "Scale, grinder, brewer, kettle. Upgrade whatever they already have."
+      "blurb": "Scale, grinder, brewer, kettle. Upgrade whatever they already have.",
+      "live": false
     },
     {
       "id": "espresso",
