@@ -1052,26 +1052,36 @@
       "name": "Apron with their name",
       "tier": "",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "~1000",
       "note": "So they can run their own house café.",
-      "image": "",
+      "image": "https://blaconyx.com/cdn/shop/files/BlaconyxApron-4.jpg?v=1696249561",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Blaconyx",
+          "url": "https://blaconyx.com/products/blaconyx-4"
+        }
+      ]
     },
     {
       "id": "coffee-books",
       "category": "bar-setup",
       "type": "Read",
       "name": "Coffee books",
-      "tier": "",
+      "tier": "Starter",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "~1500",
       "note": "",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91cE1AigdcL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://link.amazon/B07MPzMxK"
+        }
+      ]
     },
     {
       "id": "stovetop-gooseneck",
@@ -1901,6 +1911,25 @@
         {
           "label": "Brewing Gadgets",
           "url": "https://brewinggadgets.in/products/origami-sensory-flavor-cup-pink?variant=68253751083228&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=google&utm_medium=cpc&utm_campaign=SDMS-All-Products-Shopping-Campaign&gad_source=1&gad_campaignid=22857268977&gbraid=0AAAAACUjTJv-rU8jog_7wkmViN3XNYieO&gclid=CjwKCAiA_vPYBhA4EiwAiexW8gjKzeZBEL6IiWrQ3HDC5-Cr4mYBHIl0quDvPeA_WX15EeObcBWSohoC198QAvD_BwE"
+        }
+      ]
+    },
+    {
+      "id": "how-to-make-the-best-coffee-at-home",
+      "category": "bar-setup",
+      "type": "Read",
+      "name": "How to make the best coffee at home",
+      "tier": "Starter",
+      "price": 935,
+      "priceLabel": "1000",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71K2mfzKgPL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B071HWoCw"
         }
       ]
     }
