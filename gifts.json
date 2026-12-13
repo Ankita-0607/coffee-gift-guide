@@ -730,13 +730,17 @@
       "price": 749,
       "priceLabel": "",
       "note": "Good coffee, no gear needed.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/812j6mgiSmL._SL1500_.jpg",
       "pick": false,
       "draft": false,
       "links": [
         {
           "label": "Kruti Coffee",
           "url": "https://kruticoffee.com/collections/all"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B09ZeIAdy"
         }
       ]
     },
@@ -749,7 +753,7 @@
       "price": 400,
       "priceLabel": "",
       "note": "Indian specialty coffee, anywhere.",
-      "image": "",
+      "image": "https://halflightcoffee.com/cdn/shop/files/DD2.jpg?v=1754460774&width=2890",
       "pick": false,
       "draft": false,
       "links": [
@@ -764,37 +768,47 @@
       "category": "accessories",
       "type": "Under ₹1K",
       "name": "Coffee Plus Group Cleaning Brush",
-      "tier": "",
+      "tier": "Starter",
       "price": 770,
       "priceLabel": "",
       "note": "For your espresso friend. Used every day.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/4122laD9gwL._SL1080_.jpg",
       "pick": false,
       "draft": true,
-      "links": []
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0it5EDAH"
+        }
+      ]
     },
     {
       "id": "explorer-pack",
       "category": "accessories",
       "type": "Beans",
       "name": "Bean explorer pack",
-      "tier": "",
-      "price": null,
+      "tier": "Starter",
+      "price": 725,
       "priceLabel": "",
       "note": "New roasters to discover.",
       "image": "",
-      "pick": true,
-      "draft": true,
-      "links": []
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Exst",
+          "url": "https://www.exstcoffee.com/discovery-sets/explore/buy"
+        }
+      ]
     },
     {
       "id": "chemex-pin",
       "category": "accessories",
       "type": "Merch",
       "name": "Pour-over enamel pin",
-      "tier": "",
+      "tier": "Starter",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "~500",
       "note": "Cute, and they'll actually wear it.",
       "image": "",
       "pick": false,
@@ -803,6 +817,10 @@
         {
           "label": "Little Things Cute",
           "url": "https://littlethingscute.com/product/pour-over-coffee-chemex-enamel-lapel-pin/"
+        },
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0jckgRvL"
         }
       ]
     },
