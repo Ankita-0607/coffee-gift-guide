@@ -1951,6 +1951,25 @@
           "url": "https://www.nicobar.com/products/ceylon-trail-tea-cups-set-of-2"
         }
       ]
+    },
+    {
+      "id": "coffee-bean-pin",
+      "category": "accessories",
+      "type": "Merch",
+      "name": "Coffee Bean Pin",
+      "tier": "Starter",
+      "price": 450,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://blaconyx.com/cdn/shop/files/92A88A05-B817-4C84-956E-3DBBE18DEF7B.jpg?v=1768732754",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "blaconyx",
+          "url": "https://blaconyx.com/products/enamel-pins-coffee-bean"
+        }
+      ]
     }
   ],
   "coupons": []
