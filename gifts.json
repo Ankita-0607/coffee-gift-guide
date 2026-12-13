@@ -13,27 +13,31 @@
       "id": "pour-over",
       "name": "Pour-over",
       "blurb": "Scale, grinder, brewer, kettle. Upgrade whatever they already have.",
-      "live": false
+      "live": true
     },
     {
       "id": "espresso",
       "name": "Espresso",
-      "blurb": "Check their portafilter size first: 51, 54 or 58mm."
+      "blurb": "Check their portafilter size first: 51, 54 or 58mm.",
+      "live": false
     },
     {
       "id": "alt-brewers",
       "name": "Alternative brewers",
-      "blurb": "Moka pot, South Indian filter, French press, AeroPress and cold brew."
+      "blurb": "Moka pot, South Indian filter, French press, AeroPress and cold brew.",
+      "live": false
     },
     {
       "id": "accessories",
       "name": "Accessories",
-      "blurb": "Small gifts they'll use every single day."
+      "blurb": "Small gifts they'll use every single day.",
+      "live": false
     },
     {
       "id": "bar-setup",
       "name": "Bar setup",
-      "blurb": "Gifts for their coffee corner."
+      "blurb": "Gifts for their coffee corner.",
+      "live": false
     }
   ],
   "items": [
