@@ -1640,7 +1640,7 @@
     },
     {
       "id": "mini-vacuum-with-brush-attachment",
-      "category": "accessories",
+      "category": "bar-setup",
       "type": "Organise",
       "name": "Mini Vacuum with Brush Attachment",
       "tier": "",
@@ -1659,10 +1659,10 @@
     },
     {
       "id": "borosilicate-iced-coffee-tumbler",
-      "category": "accessories",
+      "category": "bar-setup",
       "type": "Decorate",
       "name": "Borosilicate Iced Coffee Tumbler",
-      "tier": "",
+      "tier": "Starter",
       "price": null,
       "priceLabel": "~400",
       "note": "For iced coffees and frappes",
