@@ -1694,6 +1694,44 @@
           "url": "https://link.amazon/B0g9b5Q3A"
         }
       ]
+    },
+    {
+      "id": "coffee-table-mat-with-knockbox",
+      "category": "bar-setup",
+      "type": "Organise",
+      "name": "Coffee table Mat with knockbox",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "1500-1800",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61jquL0lbIL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0b7LjnLb"
+        }
+      ]
+    },
+    {
+      "id": "coffee-filter-press",
+      "category": "accessories",
+      "type": "Organise",
+      "name": "Coffee Filter Press",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "~2500",
+      "note": "This is knock off of Codale filter paper presser",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61c82rJXMXL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://link.amazon/B0bXTrWjp"
+        }
+      ]
     }
   ],
   "coupons": []
