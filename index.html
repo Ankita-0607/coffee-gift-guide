@@ -25,6 +25,8 @@ h1{margin:12px 0 0;font-family:var(--serif);font-weight:500;font-size:clamp(40px
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px var(--sans);padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.soon{background:#EFEDE8;border-style:dashed;border-color:#CFC8BA;color:#6F6F6F;cursor:default;display:inline-flex;align-items:center;gap:8px}
+.soon-tag{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6F6F6F;background:#E2DED6;padding:2px 8px;border-radius:999px}
 .chips.price .chip{font-size:14px;padding:8px 14px;min-height:40px}
 .chips.price .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
 .cat-head{padding:32px 0 8px;text-align:center}
@@ -33,6 +35,7 @@ h1{margin:12px 0 0;font-family:var(--serif);font-weight:500;font-size:clamp(40px
 .share{margin-top:14px;border:none;background:none;color:var(--accent);font:500 14px var(--sans);text-decoration:underline;cursor:pointer;min-height:44px}
 .section-title{margin:36px 0 16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:center}
 .card.pick{border:2px solid var(--accent)}
 .thumb{aspect-ratio:1/1;border-radius:12px;background:#FAF8F4;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:8px}
@@ -189,7 +192,12 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
   function renderNav(){
     var cats=$('cats');cats.innerHTML='';
     state.data.categories.forEach(function(c){
-      cats.appendChild(h('button',{class:'chip',type:'button','aria-pressed':String(c.id===state.cat),onclick:function(){location.hash=c.id}},[c.name]));
+      if(isLive(c)){
+        cats.appendChild(h('button',{class:'chip',type:'button','aria-pressed':String(c.id===state.cat),onclick:function(){location.hash=c.id}},[c.name]));
+      }else{
+        var msg=c.soon?c.name+' · '+c.soon:c.name+' is coming soon';
+        cats.appendChild(h('button',{class:'chip soon',type:'button','aria-disabled':'true','aria-label':msg,onclick:function(){toast(msg)}},[c.name,h('span',{class:'soon-tag',text:c.soon||'Soon'})]));
+      }
     });
     var bands=$('bands');bands.innerHTML='';
     BANDS.forEach(function(b){
@@ -212,7 +220,7 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
       }},['Copy link to this list'])
     ]));
     if(!items.length){main.appendChild(h('p',{class:'empty',text:'Nothing in this price range yet. Try another one.'}));return}
-    var picks=items.filter(function(it){return it.pick}).slice(0,4);
+    var picks=items.filter(function(it){return it.pick}).slice(0,8);
     if(picks.length){
       main.appendChild(h('p',{class:'section-title',text:'My top picks'}));
       main.appendChild(h('div',{class:'grid'},picks.map(card)));
@@ -229,9 +237,10 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding:0
 
   function fromHash(){
     var id=decodeURIComponent(location.hash.slice(1));
-    var cats=state.data.categories;
+    var cats=state.data.categories.filter(isLive);
     state.cat=cats.some(function(c){return c.id===id})?id:(cats[0]&&cats[0].id);
   }
+  function isLive(c){return c&&c.live!==false}
 
   function renderStatic(){
     var d=state.data,p=d.profile||{};
