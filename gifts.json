@@ -1637,6 +1637,63 @@
           "url": "https://link.amazon/B09sQYktN"
         }
       ]
+    },
+    {
+      "id": "mini-vacuum-with-brush-attachment",
+      "category": "accessories",
+      "type": "Organise",
+      "name": "Mini Vacuum with Brush Attachment",
+      "tier": "",
+      "price": null,
+      "priceLabel": "~2500",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51eCwpUVwqL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0ecAyBzQ"
+        }
+      ]
+    },
+    {
+      "id": "borosilicate-iced-coffee-tumbler",
+      "category": "accessories",
+      "type": "Decorate",
+      "name": "Borosilicate Iced Coffee Tumbler",
+      "tier": "",
+      "price": null,
+      "priceLabel": "~400",
+      "note": "For iced coffees and frappes",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61xPL67EXZL._SL1254_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0hmM1oyc"
+        }
+      ]
+    },
+    {
+      "id": "coffee-light-up-fridge-magnet",
+      "category": "accessories",
+      "type": "Decorate",
+      "name": "Coffee Light Up Fridge Magnet",
+      "tier": "Starter",
+      "price": 500,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/I/61fEZTU-UwL._SL1402_.jpg",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0g9b5Q3A"
+        }
+      ]
     }
   ],
   "coupons": []
