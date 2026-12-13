@@ -1732,6 +1732,25 @@
           "url": "https://link.amazon/B0bXTrWjp"
         }
       ]
+    },
+    {
+      "id": "origami-double-walled-ceramic-cup",
+      "category": "bar-setup",
+      "type": "Under ₹1K",
+      "name": "Origami Double Walled Ceramic Cup",
+      "tier": "Starter",
+      "price": 750,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51jnEkps-gL._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B06di6Ecv"
+        }
+      ]
     }
   ],
   "coupons": []
