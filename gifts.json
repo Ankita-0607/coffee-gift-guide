@@ -937,34 +937,6 @@
       ]
     },
     {
-      "id": "bar-mat",
-      "category": "bar-setup",
-      "type": "Organise",
-      "name": "Bar mat",
-      "tier": "",
-      "price": null,
-      "priceLabel": "",
-      "note": "The whole setup sits on it.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
-    },
-    {
-      "id": "mini-vacuum",
-      "category": "bar-setup",
-      "type": "Organise",
-      "name": "Mini vacuum cleaner",
-      "tier": "",
-      "price": null,
-      "priceLabel": "",
-      "note": "Coffee grounds get everywhere.",
-      "image": "",
-      "pick": false,
-      "draft": true,
-      "links": []
-    },
-    {
       "id": "coffee-frames",
       "category": "bar-setup",
       "type": "Decorate",
@@ -992,10 +964,15 @@
       "price": null,
       "priceLabel": "",
       "note": "Tiny, cute and so much fun.",
-      "image": "",
+      "image": "https://bitblox.in/cdn/shop/files/Firefly20250321225427.png?v=1748250178&width=1100",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Bitblox",
+          "url": "https://bitblox.in/products/sweet-home-cafe-643-pieces?utm_campaign=120254137583330652&ad_id=120254137583340652&utm_id=120254137583330652&campaign_id=120254137583330652&utm_medium=paid&utm_term=120254137583350652&utm_content=120254137583340652&utm_source=facebook&fbclid=PAdGRleAWJwh5leHRuA2FlbQEwAHBkb2YCZmRpZBZRP4cUTCCIKKZtWdUa_ajSn0qS_CIvYWRpZAGrOoBUMvTsc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnhza_0Dwr0C-9pdrLwr0Jb-Lfg8AwnUJkUaUcy74B4nGkI103fnUfVdMTv5A_aem_LtBy69qXAGtNQ-NmkXvk7w"
+        }
+      ]
     },
     {
       "id": "commissioned-painting",
@@ -1004,11 +981,11 @@
       "name": "A commissioned painting of their coffee bar",
       "tier": "",
       "price": null,
-      "priceLabel": "",
-      "note": "By my friend @[handle].",
+      "priceLabel": "2000-5000",
+      "note": "By my friend @ameyswift.",
       "image": "",
       "pick": true,
-      "draft": true,
+      "draft": false,
       "links": []
     },
     {
@@ -1020,38 +997,53 @@
       "price": null,
       "priceLabel": "",
       "note": "Check what they drink first.",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71E-J-bjRKL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0dP7gKin"
+        }
+      ]
     },
     {
       "id": "pour-over-glasses",
       "category": "bar-setup",
       "type": "Serve",
       "name": "Pour-over glasses",
-      "tier": "",
+      "tier": "Starter",
       "price": null,
-      "priceLabel": "",
-      "note": "Loveramics is gorgeous; regular ones are lovely too.",
-      "image": "",
+      "priceLabel": "600-700",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71-qFjTENDL._SL1500_.jpg",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B06GwlRV1"
+        }
+      ]
     },
     {
       "id": "sensory-glasses",
       "category": "bar-setup",
       "type": "Serve",
       "name": "Sensory tasting glasses",
-      "tier": "",
+      "tier": "Upgrade",
       "price": null,
-      "priceLabel": "",
+      "priceLabel": "2000",
       "note": "For the friend who loves tasting.",
-      "image": "",
+      "image": "https://www.nekofi.in/cdn/shop/files/nekofiwebsite19julyai-35.png?v=1784545422&width=2400",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Nekofi",
+          "url": "https://www.nekofi.in/products/3-lip-sensory-coffee-glass?srsltid=AY6E963Ux27ZI6DMSAU2swkz-5s7b-rRaE6_WnqfFPo2UUBMVvWc4KnT"
+        }
+      ]
     },
     {
       "id": "name-apron",
@@ -1833,6 +1825,63 @@
         {
           "label": "Amazon",
           "url": "https://link.amazon/B0aLI8o5z"
+        }
+      ]
+    },
+    {
+      "id": "coffee-frames-posters",
+      "category": "bar-setup",
+      "type": "Decorate",
+      "name": "Coffee frames & posters",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "200-500",
+      "note": "",
+      "image": "https://images.meesho.com/images/products/1113167133/m4t3r_512.avif?width=512",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Meesho",
+          "url": "https://www.meesho.com/coffee-love-wall-art-cute-pink-coffee-cup-poster-aesthetic-cafe-kitchen-decor/p/ier199"
+        }
+      ]
+    },
+    {
+      "id": "coffee-frames-posters-2",
+      "category": "bar-setup",
+      "type": "Decorate",
+      "name": "Coffee frames & posters",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "200-500",
+      "note": "",
+      "image": "https://images.meesho.com/images/products/984709299/bvfbc_512.avif?width=512",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Meesho",
+          "url": "https://www.meesho.com/a4-frame-coffee-club-wall-art-set-of-3-minimalist-coffee-bar-prints-neutral-kitchen-cafe-decor-wooden-frame-coffee-artwork/p/ga9qk3"
+        }
+      ]
+    },
+    {
+      "id": "loveramics-mikael-jasin-tasting-cup-gift",
+      "category": "bar-setup",
+      "type": "Serve",
+      "name": "Loveramics Mikael Jasin Tasting Cup Gift Set",
+      "tier": "",
+      "price": null,
+      "priceLabel": "2500",
+      "note": "",
+      "image": "https://www.benkibrewingtools.com/cdn/shop/files/C117-X001ACR.webp?v=1779098180&width=800",
+      "pick": true,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://www.benkibrewingtools.com/products/loveramics-mikael-jasin-tasting-cup-gift-set"
         }
       ]
     }
