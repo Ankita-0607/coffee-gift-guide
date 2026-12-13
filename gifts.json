@@ -1580,6 +1580,25 @@
           "url": "https://dotbadges.com/product/coffee-brooch-enamel-pin/"
         }
       ]
+    },
+    {
+      "id": "abaca-paper-filter",
+      "category": "accessories",
+      "type": "Under ₹1K",
+      "name": "Abaca Paper filter",
+      "tier": "",
+      "price": null,
+      "priceLabel": "~1000",
+      "note": "Investment worthy paper filters",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/811KqKrPM1L._SL1500_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0e0BpWdJ"
+        }
+      ]
     }
   ],
   "coupons": []
