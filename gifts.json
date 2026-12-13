@@ -1618,6 +1618,25 @@
           "url": "https://link.amazon/B07rBXJGT"
         }
       ]
+    },
+    {
+      "id": "miniature-cafe",
+      "category": "accessories",
+      "type": "Decorate",
+      "name": "Miniature Cafe",
+      "tier": "Starter",
+      "price": null,
+      "priceLabel": "~1000",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/712J6fUJjlL._SL1080_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B09sQYktN"
+        }
+      ]
     }
   ],
   "coupons": []
