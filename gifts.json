@@ -975,18 +975,23 @@
       ]
     },
     {
-      "id": "commissioned-painting",
+      "id": "coffee-frames-posters",
       "category": "bar-setup",
       "type": "Decorate",
-      "name": "A commissioned painting of their coffee bar",
-      "tier": "",
+      "name": "Coffee frames & posters",
+      "tier": "Starter",
       "price": null,
-      "priceLabel": "2000-5000",
-      "note": "By my friend @ameyswift.",
-      "image": "",
-      "pick": true,
+      "priceLabel": "200-500",
+      "note": "",
+      "image": "https://images.meesho.com/images/products/1113167133/m4t3r_512.avif?width=512",
+      "pick": false,
       "draft": false,
-      "links": []
+      "links": [
+        {
+          "label": "Meesho",
+          "url": "https://www.meesho.com/coffee-love-wall-art-cute-pink-coffee-cup-poster-aesthetic-cafe-kitchen-decor/p/ier199"
+        }
+      ]
     },
     {
       "id": "broad-mugs",
@@ -1839,25 +1844,6 @@
       ]
     },
     {
-      "id": "coffee-frames-posters",
-      "category": "bar-setup",
-      "type": "Decorate",
-      "name": "Coffee frames & posters",
-      "tier": "Starter",
-      "price": null,
-      "priceLabel": "200-500",
-      "note": "",
-      "image": "https://images.meesho.com/images/products/1113167133/m4t3r_512.avif?width=512",
-      "pick": false,
-      "draft": false,
-      "links": [
-        {
-          "label": "Meesho",
-          "url": "https://www.meesho.com/coffee-love-wall-art-cute-pink-coffee-cup-poster-aesthetic-cafe-kitchen-decor/p/ier199"
-        }
-      ]
-    },
-    {
       "id": "coffee-frames-posters-2",
       "category": "bar-setup",
       "type": "Decorate",
@@ -1875,6 +1861,20 @@
           "url": "https://www.meesho.com/a4-frame-coffee-club-wall-art-set-of-3-minimalist-coffee-bar-prints-neutral-kitchen-cafe-decor-wooden-frame-coffee-artwork/p/ga9qk3"
         }
       ]
+    },
+    {
+      "id": "commissioned-painting",
+      "category": "bar-setup",
+      "type": "Decorate",
+      "name": "A commissioned painting of their coffee bar",
+      "tier": "",
+      "price": null,
+      "priceLabel": "2000-5000",
+      "note": "By my friend @ameyswift.",
+      "image": "",
+      "pick": true,
+      "draft": false,
+      "links": []
     },
     {
       "id": "loveramics-mikael-jasin-tasting-cup-gift",
