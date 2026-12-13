@@ -1884,6 +1884,25 @@
           "url": "https://www.benkibrewingtools.com/products/loveramics-mikael-jasin-tasting-cup-gift-set"
         }
       ]
+    },
+    {
+      "id": "origami-sensory-flavor-cup",
+      "category": "bar-setup",
+      "type": "Serve",
+      "name": "Origami Sensory Flavor Cup",
+      "tier": "Investment",
+      "price": null,
+      "priceLabel": "~3500",
+      "note": "",
+      "image": "https://brewinggadgets.in/cdn/shop/files/78761960_a_2_1024x1024_2x_58e11f55-aa50-4e42-a5d0-a024991b7c8c.webp?v=1753944921",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Brewing Gadgets",
+          "url": "https://brewinggadgets.in/products/origami-sensory-flavor-cup-pink?variant=68253751083228&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=google&utm_medium=cpc&utm_campaign=SDMS-All-Products-Shopping-Campaign&gad_source=1&gad_campaignid=22857268977&gbraid=0AAAAACUjTJv-rU8jog_7wkmViN3XNYieO&gclid=CjwKCAiA_vPYBhA4EiwAiexW8gjKzeZBEL6IiWrQ3HDC5-Cr4mYBHIl0quDvPeA_WX15EeObcBWSohoC198QAvD_BwE"
+        }
+      ]
     }
   ],
   "coupons": []
