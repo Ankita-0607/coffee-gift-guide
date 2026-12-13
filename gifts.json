@@ -1932,6 +1932,25 @@
           "url": "https://link.amazon/B071HWoCw"
         }
       ]
+    },
+    {
+      "id": "pour-over-cup-set-of-2",
+      "category": "bar-setup",
+      "type": "Serve",
+      "name": "Pour Over Cup set of 2",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "1000-1500",
+      "note": "",
+      "image": "https://www.nicobar.com/cdn/shop/files/NBI037845_6.jpg?v=1738835424&width=240",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Nicobar",
+          "url": "https://www.nicobar.com/products/ceylon-trail-tea-cups-set-of-2"
+        }
+      ]
     }
   ],
   "coupons": []
