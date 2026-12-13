@@ -732,7 +732,7 @@
       "note": "Good coffee, no gear needed.",
       "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/812j6mgiSmL._SL1500_.jpg",
       "pick": false,
-      "draft": false,
+      "draft": true,
       "links": [
         {
           "label": "Kruti Coffee",
