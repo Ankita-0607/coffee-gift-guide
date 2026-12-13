@@ -844,13 +844,19 @@
       "type": "Organise",
       "name": "MUVNA Bean Storage Canister",
       "tier": "Starter",
-      "price": 1423,
-      "priceLabel": "",
+      "price": null,
+      "priceLabel": "1500-2000",
       "note": "Airtight, with a degassing valve.",
-      "image": "",
+      "image": "https://muvnacoffee.com/cdn/shop/files/muvna-coffee-canister-250g-white-specs.jpg?v=1796807043&width=3840",
       "pick": false,
-      "draft": true,
-      "links": []
+      "draft": false,
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/muvna-coffee-bean-storage-canister?srsltid=AY6E960Nlq8TPus0q4tupras7-Ych2D-J0vE9tbafzsbmJX3s-lSeMGt",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "timemore-vacuum",
@@ -858,10 +864,10 @@
       "type": "Organise",
       "name": "Timemore Vacuum Canister",
       "tier": "Upgrade",
-      "price": 1823,
-      "priceLabel": "",
+      "price": null,
+      "priceLabel": "1500-2000",
       "note": "Works best with the Timemore vacuum pump.",
-      "image": "",
+      "image": "https://cdn.shopify.com/s/files/1/0929/4128/7793/files/1200ml_Black.webp?v=1787487179",
       "pick": true,
       "draft": false,
       "links": [
@@ -881,10 +887,16 @@
       "price": 2990,
       "priceLabel": "",
       "note": "Every tool has a home.",
-      "image": "",
+      "image": "https://cdn.shopify.com/s/files/1/0929/4128/7793/files/PDP-Bincoo_Multifunctional_Storage_Tamping_Station_8.webp?v=1768155457",
       "pick": false,
       "draft": true,
-      "links": []
+      "links": [
+        {
+          "label": "Coffee Plus",
+          "url": "https://coffeeplus.in/products/bincoo-multifunctional-storage-tamping-station?srsltid=AY6E963PQQ8LlybQTgxFgcGs5O2XDMagJ0YYKUjZrRuToxFhA7G3O7na",
+          "coupon": "ANKITA5"
+        }
+      ]
     },
     {
       "id": "cp-pour-over-stand",
