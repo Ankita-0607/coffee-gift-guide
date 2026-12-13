@@ -1561,6 +1561,25 @@
           "url": "https://link.amazon/B08FNMfzD"
         }
       ]
+    },
+    {
+      "id": "coffee-pin",
+      "category": "accessories",
+      "type": "Merch",
+      "name": "Coffee pin",
+      "tier": "Starter",
+      "price": 150,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://dotbadges.com/wp-content/uploads/2025/01/Coffee.webp",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Dot Badges",
+          "url": "https://dotbadges.com/product/coffee-brooch-enamel-pin/"
+        }
+      ]
     }
   ],
   "coupons": []
