@@ -2013,6 +2013,82 @@
           "url": "https://link.amazon/B0f28Flhx"
         }
       ]
+    },
+    {
+      "id": "ceramic-espresso-cup",
+      "category": "espresso",
+      "type": "Serve",
+      "name": "Ceramic Espresso Cup",
+      "tier": "Starter",
+      "price": 160,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51zuSGUDhKL._SL1024_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B09kXwkSi"
+        }
+      ]
+    },
+    {
+      "id": "porcelain-espresso-cup-with-saucer",
+      "category": "espresso",
+      "type": "Serve",
+      "name": "Porcelain Espresso Cup with Saucer",
+      "tier": "Upgrade",
+      "price": null,
+      "priceLabel": "1500-2000",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/I/410Rdg+Cu5L._SL1000_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://link.amazon/B07Mn1E6m"
+        }
+      ]
+    },
+    {
+      "id": "espresso-cup-and-saucer",
+      "category": "espresso",
+      "type": "Serve",
+      "name": "Espresso Cup and Saucer",
+      "tier": "Starter",
+      "price": 650,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/31hmenpy07L.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Store",
+          "url": "https://link.amazon/B0i7z9RRK"
+        }
+      ]
+    },
+    {
+      "id": "araku-espresso-cups",
+      "category": "espresso",
+      "type": "Serve",
+      "name": "ARAKU Espresso Cups",
+      "tier": "Upgrade",
+      "price": 1200,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://www.arakucoffee.in/cdn/shop/files/YellowespressocupsetMug.jpg?v=1686917857&width=1300",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Araku",
+          "url": "https://www.arakucoffee.in/products/orange-espresso-cups?srsltid=AY6E962CKA4GimBVk9k8nE1jWMiKUP4oJfdMmnHk4HbPB1ev5k6SH0gL"
+        }
+      ]
     }
   ],
   "coupons": []
