@@ -2089,6 +2089,25 @@
           "url": "https://www.arakucoffee.in/products/orange-espresso-cups?srsltid=AY6E962CKA4GimBVk9k8nE1jWMiKUP4oJfdMmnHk4HbPB1ev5k6SH0gL"
         }
       ]
+    },
+    {
+      "id": "espresso-shot-glass",
+      "category": "espresso",
+      "type": "Prep tools",
+      "name": "Espresso Shot Glass",
+      "tier": "Starter",
+      "price": 499,
+      "priceLabel": "",
+      "note": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51W1Gj-fmgL._SL1024_.jpg",
+      "pick": false,
+      "draft": false,
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://link.amazon/B0aowR4Ep"
+        }
+      ]
     }
   ],
   "coupons": []
