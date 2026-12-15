@@ -19,7 +19,7 @@
       "id": "espresso",
       "name": "Espresso",
       "blurb": "Check their portafilter size first: 51, 54 or 58mm.",
-      "live": false
+      "live": true
     },
     {
       "id": "alt-brewers",
