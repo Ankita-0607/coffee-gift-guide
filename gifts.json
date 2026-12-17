@@ -25,7 +25,7 @@
       "id": "alt-brewers",
       "name": "Alternative brewers",
       "blurb": "Moka pot, South Indian filter, French press, AeroPress and cold brew.",
-      "live": false
+      "live": true
     },
     {
       "id": "accessories",
